@@ -1,0 +1,24 @@
+{
+  "name": "Antique Atlas",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "227795",
+      "slug": "antique-atlas",
+      "versionId": "6849155",
+      "versionNumber": "Antique Atlas-1.21.1-8.0.1-NeoForge.jar",
+      "filename": "Antique Atlas-1.21.1-8.0.1-NeoForge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/6849/155/Antique%20Atlas-1.21.1-8.0.1-NeoForge.jar",
+      "sha1": "61fdc2384975445faacc548076f597e40315b773",
+      "fileSize": 1477919
+    }
+  },
+  "dependents": [
+    "1621506"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

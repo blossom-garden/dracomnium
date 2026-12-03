@@ -1,6 +1,6 @@
 # Dracomnium
 
-**Minecraft 1.21.1 · neoforge 21.1.268**, 183 mods (41 dependencies), 17 resource packs
+**Minecraft 1.21.1 · neoforge 21.1.268**, 185 mods (40 dependencies), 17 resource packs
 
 ## Contents
 
@@ -9,6 +9,7 @@
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
 - [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.4`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
+- Antique Atlas `Antique Atlas-1.21.1-8.0.1-NeoForge.jar` (curseforge)
 - [Antique Atlas 4](https://modrinth.com/project/antique-atlas-4) `3.1.2+1.21`
 - [Antique Claims](https://modrinth.com/project/antique-claims) `1.0.0`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
@@ -29,6 +30,7 @@
 - [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
 - [Brick & Mortar](https://modrinth.com/project/brick-and-mortar) `1.3.1-1.21.1-neoforge`
 - [Builder's Delight](https://modrinth.com/project/builders-delight) `1.4`
+- [Burnt](https://modrinth.com/project/burnt-basic) `1.10.5.4`
 - [Chalk](https://modrinth.com/project/chalk-mod) `2.0.4`
 - [Chunksmith](https://modrinth.com/project/chunksmith) `4.9.0+1.21.1-neoforge`
 - [Cocktails Delight](https://modrinth.com/project/cocktails-delight) `1.1.12`
@@ -76,6 +78,7 @@
 - [Hands-On Vanilla](https://modrinth.com/project/handson-vanilla) `1.2.7+1.21.1-neoforge`
 - Harvest Sweep `Harvest Sweep 1.0.1 (NeoForge, 1.21.1)` (curseforge)
 - Having a Blast `Having a Blast 0.2.13 (NeoForge, 1.21.1)` (curseforge)
+- Here be doodles - Draw on your Atlas! `herebedoodles-neoforge-1.1.1-1.21.1-java21.jar` (curseforge)
 - Hot Air Balloons `Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)` (curseforge)
 - [Icy's Better Horses](https://modrinth.com/project/icys-better-horses) `2.1.8`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
@@ -88,7 +91,6 @@
 - [Jewelry (RPG Series)](https://modrinth.com/project/jewelry) `2.5.1+1.21.1-neoforge`
 - [Ji AFK Cinematic](https://modrinth.com/project/ji-afk-cinematic) `2.4.0-beta.1.1`
 - [Ji Zoom Cinematic](https://modrinth.com/project/ji-zoom-cinematic) `1.0.0`
-- [Just Zoom](https://modrinth.com/project/just-zoom) `3.1.0-1.21.1-neoforge`
 - [Kaleidoscope Compat](https://modrinth.com/project/kaleidoscope-compat) `2.9.7-neoforge+mc1.21.1-Patch.2`
 - [Kaleidoscope Cookery](https://modrinth.com/project/kaleidoscope-cookery) `1.7.0-neoforge+mc1.21.1`
 - Kaleidoscope Delight `Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)` (curseforge)
@@ -171,6 +173,7 @@
 - [Spell Power Attributes](https://modrinth.com/project/spell-power) `1.6.0+1.21.1-neoforge`
 - [Spyglass Astronomy](https://modrinth.com/project/spyglass-astronomy) `1.0.13`
 - [Spyglass Astronomy Sync](https://modrinth.com/project/spyglass-astronomy-sync) `1.0.0+1.21.8`
+- [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
 - [Starcatcher](https://modrinth.com/project/starcatcher) `4.4-NEOFORGE-1.21.1`
 - [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `3.2-NEOFORGE-1.21.1`
 - [Stohun's Vanity Collection](https://modrinth.com/project/stohuns-vanity-collection) `1.0.0`
@@ -184,7 +187,6 @@
 - [SWAY API](https://modrinth.com/project/sway) `2.4.5-neoforge+1.21.1`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
 - [Terralith](https://modrinth.com/project/terralith) `2.6.2`
-- [The Beyond](https://modrinth.com/project/the-beyond) `1.0.1`
 - [Thief](https://modrinth.com/project/thief) `1.2.7`
 - Toggle Better Combat `togglebettercombat-neoforge-1.0.0+1.21.1.jar` (curseforge)
 - [Toil and Trouble](https://modrinth.com/project/toil-and-trouble) `1.6.3+1.21.1-neoforge`

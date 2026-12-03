@@ -166,7 +166,7 @@ _version = 5
 		logConnectionConfigChangesToFile = "WARN"
 		#
 		# 
-		globalFileMaxLevel = "INFO"
+		globalFileMaxLevel = "ERROR"
 
 		[common.logging.warning]
 			#

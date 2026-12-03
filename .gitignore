@@ -66,8 +66,10 @@ overrides/.spyglass_astronomy/
 overrides/defaultconfigs/
 overrides/villagerpacks/
 mods/nautilus*
-
-config/**/*.{toml,json,json5,jsonc,txt,properties,cfg,local,yaml,yml,md}
+config/streamsreflowing/
+streamsreflowing/
+exposures
+config/**/*.{toml,json,json5,jsonc,txt,properties,cfg,local,yaml,yml,md,seen,bin}
 !config/modernfix-mixins.properties
 !config/DistantHorizons.toml
 !config/bookofdragons-common.toml

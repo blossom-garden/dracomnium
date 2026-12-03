@@ -1,0 +1,220 @@
+# Changelog
+
+## Dracomnium v1.0.0
+
+### Added
+- 3D Held Lanterns and Torches for Punchy! 1.1
+- [EMF] Entity Model Features 3.3.15-neoforge-1.21
+- [ETF] Entity Texture Features 7.2.8-neoforge-1.21
+- Amendments 1.21-2.3.4, with Moonlight Lib 1.21.1-3.9.2
+- Another Furniture 4.0.3
+- Antique Atlas Antique Atlas-1.21.1-8.0.1-NeoForge.jar
+- Antique Atlas 4 3.1.2+1.21
+- Antique Claims 1.0.0, with Forgified Fabric API 0.116.15+2.3.6+1.21.1, Open Parties and Claims neoforge-1.21.1-0.34.1
+- AppleSkin 3.0.9+mc1.21
+- Archers (RPG Series) 3.1.3+1.21.1-neoforge, with Armor Model API 1.1.0+1.21.1-neoforge, Ranged Weapon API 3.0.0+1.21.1-neoforge, Structure Pool API 1.2.1+1.21.1-neoforge
+- Archie's Dinosaurs 1.0.8, with Astemir Re Lib NeoForge-1.21.1-1.2.988-SNAPSHOT
+- Armory (RPG Series) 1.5.2+1.21.1-neoforge, with Armor Model API 1.1.0+1.21.1-neoforge, Ranged Weapon API 3.0.0+1.21.1-neoforge
+- Arsenal (RPG Series) 1.5.0+1.21.1-neoforge, with Ranged Weapon API 3.0.0+1.21.1-neoforge, Shield API 2.2.0-neoforge
+- Arts & Crafts 1.21.1-V1.6.1, with JinxedLib 1.0.4
+- Arts & Crafts x Nature's Spirit NF-1.21.1-V1.6.0, with JinxedLib 1.0.4
+- Better Combat 2.4.0+1.21.1-neoforge, with Cloth Config API 15.0.140+neoforge, playerAnimator 2.0.4+1.21.1-forge
+- Better Combat Particle 0.0.2-1.21.1
+- Better Combat Toggler 1.2.1
+- Better Compatibility Checker 21.1.8
+- Better Mob Combat - Reimagined 1.1.22
+- Better ModList 21.1.5
+- BetterF3 11.0.3, with Cloth Config API 15.0.140+neoforge
+- Book of Dragons 1.4.2-1.21.1, with FAUNA Engine 1.3
+- Brewin' And Chewin' 4.5.0+1.21.1-neoforge
+- Brick & Mortar 1.3.1-1.21.1-neoforge
+- Builder's Delight 1.4
+- Burnt 1.10.5.4, with Cloth Config API 15.0.140+neoforge
+- Chalk 2.0.4
+- Chunksmith 4.9.0+1.21.1-neoforge
+- Cocktails Delight 1.1.12
+- Comforts 9.0.5+1.21.1
+- Continuity 3.0.0+1.21.neoforge, with Forgified Fabric API 0.116.15+2.3.6+1.21.1
+- Country Roads Country Roads 1.0.0-beta.10 (NeoForge, 1.21.1)
+- Crate Delight 26.07.01-1.21-neoforge
+- Create: Sky createsky-0.1.2.jar
+- Curios API 9.6.1+1.21.1
+- Custom Biome Saplings 1.1.6+mod
+- Customers 2.2.2, with Architectury API 13.0.12+neoforge
+- Datapack/Gamerule Menus 2.2.0+1.21
+- Distant Horizons 3.3.3-1.21.1
+- Distant Horizons SeedGen 0.9.1
+- Dungeons and Taverns v4.4.4+mod
+- Dynamic FPS 3.11.4
+- EMF Compat: Better Combat 2.1.2, with EMF Compat: Core 2.4.0
+- EMF Compat: Exposure 1.0.1, with EMF Compat: Core 2.4.0
+- EMF Compat: Supplementaries 1.1.2, with EMF Compat: Core 2.4.0
+- EMI 1.1.24+1.21.1+neoforge
+- Enchanted Bookshelves 1.0
+- Entity Culling 1.12.2
+- Envelope 0.8.2
+- Explosive Enhancement: Reforged 1.2.0
+- Exposure 1.9.21
+- Exposure Catalog 1.1.2
+- Exposure: Polaroid 1.1.6
+- Fabric API 0.115.6+1.21.1
+- Fancy World Animations [FWA] 1.3.10
+- Farmer's Delight 1.21.1-1.3.4
+- Fast Noise 1.0.13+1.21.1+neoforge
+- FerriteCore 7.0.3-neoforge
+- Field Guide 1.27.1+1.21.1-neoforge
+- Fresh Animations 1.11.2
+- Fresh Animations: Creepers 2.2.0
+- Fresh Animations: Details 2.4.0
+- Fresh Animations: Emissive 1.7.0
+- Fresh Animations: Objects 2.1.2
+- Fresh Animations: Player Extension 1.1.0
+- Fresh Animations: Player Extension + Just Expressions 1.2
+- Fresh Animations: Quivers 2.3.0
+- Fresh Animations: Spiders 2.3.1
+- Goulden's Vanilla Backpack 1.1
+- Hands-On Delight 1.8.0+1.21.1-neoforge, with Diegesis 1.0.0-beta.21+1.21.1-neoforge
+- Hands-On Let's Do 1.3.2+1.21.1-neoforge, with Diegesis 1.0.0-beta.21+1.21.1-neoforge
+- Hands-On Vanilla 1.2.7+1.21.1-neoforge, with Diegesis 1.0.0-beta.21+1.21.1-neoforge
+- Harvest Sweep Harvest Sweep 1.0.1 (NeoForge, 1.21.1)
+- Having a Blast Having a Blast 0.2.13 (NeoForge, 1.21.1)
+- Here be doodles - Draw on your Atlas! herebedoodles-neoforge-1.1.1-1.21.1-java21.jar
+- Hot Air Balloons Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)
+- Icy's Better Horses 2.1.8, with Geckolib 4.9.6, Modonomicon 1.21.1-1.123.2
+- ImmediatelyFast 1.6.15+1.21.1-neoforge
+- Immersive Gateways 0.0.8+1.21.1
+- Immersive Melodies 0.8.5+1.21.1
+- Immersive Overlays 1.8.7+1.21.1-neoforge
+- Interactive Foliage 2.2.1-neoforge+1.21.1
+- Item Descriptions 2.8.0+1.21.1-neoforge
+- Jade 🔍 15.10.6+neoforge
+- Jewelry (RPG Series) 2.5.1+1.21.1-neoforge, with Ranged Weapon API 3.0.0+1.21.1-neoforge, Structure Pool API 1.2.1+1.21.1-neoforge
+- Ji AFK Cinematic 2.4.0-beta.1.1
+- Ji Zoom Cinematic 1.0.0
+- Kaleidoscope Compat 2.9.7-neoforge+mc1.21.1-Patch.2
+- Kaleidoscope Cookery 1.7.0-neoforge+mc1.21.1
+- Kaleidoscope Delight Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)
+- Kaleidoscope Fair Chopping Board 1.0.0+1.21.1Neo
+- Kaleidoscope Grilling 1.1.1
+- Kaleidoscope Nether 1.1.4-neoforge+mc1.21.1
+- Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1
+- Kaleidoscope World Liquor 1.2.0-neoforge+1.21.1-fix
+- Kaleidoscope_bloodwine 1.1.0
+- Kaleidoscope：Dimensions wine 1.5.14-mc1.21.1-neoforge
+- Kotlin for Forge 5.13.0
+- LambDynamicLights - Dynamic Lights 4.8.11+1.21.1
+- Leawind's Third Person 3.0.3-beta+neoforge-1.21, with Perspective API 1.5.0-beta+neoforge-1.21
+- Let Me dress 1.0.0
+- Lithium mc1.21.1-0.15.4-neoforge
+- Living Wind v1.4.2 - [NeoForge 1.21.1]
+- Lootr 1.21.1-1.11.38.127
+- Mannequins 3.0.0-rc.1
+- McQoy 0.4.1+neo-1.21
+- MemGuard 1.0.4
+- MidnightLib 1.10.0+1.21.1-neoforge
+- Modded Swords x Punchy! Compatibility 1.5.2
+- ModernFix 5.28.0+mc1.21.1
+- Monobank 1.2.0
+- More Culling 1.0.11, with Cloth Config API 15.0.140+neoforge
+- More Delight (for Farmer's Delight) 26.05.20a-1.21-neoforge, with Delight Lib 26.05.18-1.21-neoforge
+- Mouse Tweaks 1.21-2.26.1-neoforge
+- My Nether's Delight 1.10.4.1
+- Naturalist 2.0.7+1.21.1-neoforge
+- Nature's Delight 1.13.2-1.21.1
+- Nature's Spirit 2.3.2-1.21.1, with Lithostitched 1.8.1-neoforge-21.1
+- No Chat Reports NeoForge-1.21.1-v2.9.1
+- Not Enough Recipe Book [NERB] 0.6.2+1.21.1, with ShatterLib | OctoLib 0.6.3.3+1.21
+- Numismatic Overhaul Reforged Again 2.0.1, with oωo (owo-lib) 0.12.15.6-beta.1+1.21
+- OmniCut: Better Wood, Copper, and Stone Cutter 1.121.0+mod
+- Overgrown's Apoli 1.139.0
+- Overgrown's Origins 1.53.0
+- Packed Packs 2.4.0+1.21.1
+- Paladins & Priests (RPG Series) 3.1.3+1.21.1-neoforge, with Armor Model API 1.1.0+1.21.1-neoforge, Shield API 2.2.0-neoforge, Structure Pool API 1.2.1+1.21.1-neoforge
+- Particle Rain v4.0.4+1.21.1-neoforge
+- Particular ✨ Reforged 1.6.1
+- Penchant 0.3.7+connector+mc1.21.1, with Forgified Fabric API 0.116.15+2.3.6+1.21.1
+- Player Emotes 2.0.3+1.21.1-neoforge
+- Profet's Timber Timber 2.4.0 (NeoForge, 1.21.1)
+- Profet's Veinminer Veinminer 2.2.2 (NeoForge, 1.21.1)
+- quick pack neoforge-1.5.2+1.21.1
+- rainbow's foliage: polytone 2.2, with Polytone 1.21-5.3.8
+- Realistic Waves Whitecap 2.4.2 (NeoForge 1.21.1)
+- ReArm: Combat Overhaul 2.5.10+1.21.1, with Fzzy Config 0.7.7+fix1+1.21+neoforge
+- Redirected neoforge-1.21.1-1.0.0, with TxniLib neoforge-1.21.1-1.0.24
+- Reese's Sodium Options mc1.21.1-2.2.6+neoforge
+- Regions Unexplored 0.6.3-neoforge-21.1, with Lithostitched 1.8.1-neoforge-21.1
+- Relics (RPG Series) 1.4.0+1.21.1-neoforge, with Ranged Weapon API 3.0.0+1.21.1-neoforge
+- Rogues & Warriors (RPG Series) 3.1.3+1.21.1-neoforge, with Armor Model API 1.1.0+1.21.1-neoforge, Structure Pool API 1.2.1+1.21.1-neoforge
+- RPG Dialogue 1.1.4
+- RPG Errands 1.0.3
+- RPG Mob Levelling 1.0
+- RPG Series Compat rpgseriescompat-1.21
+- RPG Villagers 1.3.2
+- Runelic 21.1.5, with Bookshelf 21.1.81, Prickle 21.1.11
+- Runes 1.3.2+1.21.1-neoforge, with Bundle API 1.1.0-neoforge
+- Scholar 1.2.11
+- Seamless Sleep neoforge-1.21+1.21.1-2.5.3
+- SeamlessChunks 0.1.0-beta.7+1.21.1-neoforge, with Architectury API 13.0.12+neoforge
+- SeeU 0.9.6
+- ServerCore 1.5.19+1.21.1
+- Simple Corpse 1.9.1
+- Simple Grass Flowers 2.0.0
+- Simple Lower Grass Sides 1.3.0
+- Simple Smithing Overhaul 2.10.8+1.21.1, with Fzzy Config 0.7.7+fix1+1.21+neoforge
+- Sinytra Connector 2.0.0-beta.17+1.21.1, with Forgified Fabric API 0.116.15+2.3.6+1.21.1
+- Sky Lands: Reimagined v0.9.5.1 - [NeoForge 1.21.1], with Geckolib 4.9.6, Lithostitched 1.8.1-neoforge-21.1, playerAnimator 2.0.4+1.21.1-forge
+- Snappy Blocks Snappy Blocks 0.0.69 (NeoForge, 1.21, 1.21.1)
+- Sniffer Overhaul 1.2.5
+- Sodium mc1.21.1-0.8.13-neoforge
+- Sodium Extra mc1.21.1-0.9.5+neoforge
+- Sooty Chimneys 1.3.5
+- Sound Physics Remastered neoforge-1.21.1-1.5.2
+- Spawn 4.0.8, with Teal Lib 1.3.teal
+- Spell Engine 1.10.9+1.21.1-neoforge, with Cloth Config API 15.0.140+neoforge, playerAnimator 2.0.4+1.21.1-forge
+- Spell Power Attributes 1.6.0+1.21.1-neoforge
+- Spyglass Astronomy 1.0.13
+- Spyglass Astronomy Sync 1.0.0+1.21.8
+- Spyglass Improvements 1.5.7+mc1.21+neoforge
+- Starcatcher 4.4-NEOFORGE-1.21.1, with Fancy Tab Sections 6.2.1-NEOFORGE-1.21.1, LibTooltips 3.0-NEOFORGE-1.21.1
+- Starcatcher's Delight - Let's Do: Kaleidoscope edition 3.2-NEOFORGE-1.21.1
+- Stohun's Vanity Collection 1.0.0, with Geckolib 4.9.6, Vanity: Core 5.0.3
+- Storage Delight 26.09.17-1.21-neoforge
+- Streams Reflowing 2.17.5
+- Structure Layout Optimizer 1.0.13+1.21.1-neoforge, with Resourceful Config 3.0.11
+- Sun & Moon Fusion 3
+- Sunbathing Godrays 1.14
+- Supplementaries 1.21.1-4.1.4, with Moonlight Lib 1.21.1-3.9.2
+- Surveyor Map Framework 1.2.4+1.21
+- SWAY API 2.4.5-neoforge+1.21.1
+- Tectonic 3.0.28-neoforge-21.1, with Lithostitched 1.8.1-neoforge-21.1
+- Terralith 2.6.2, with Lithostitched 1.8.1-neoforge-21.1
+- Thief 1.2.7
+- Toggle Better Combat togglebettercombat-neoforge-1.0.0+1.21.1.jar, with Architectury API 13.0.12+neoforge
+- Toil and Trouble 1.6.3+1.21.1-neoforge, with Asphodel API 1.4.1+1.21.1-neoforge
+- TooManyRecipeViewers 0.9.0+mc.21.1
+- Towns and Towers 1.13.11, with Cristel Lib neoforge-1.21.1-3.1.7
+- Traveler's Lantern Traveler's Lantern 0.4.3 (NeoForge, 1.21.1)
+- Traveler's Titles 1.21.1-NeoForge-5.1.3, with YUNG's API 1.21.1-NeoForge-5.1.9
+- Tweaks Delight 26.06.18-1.21-neoforge
+- Vanilla Backport 1.2.2, with Platform 1.4.2
+- Vanilla Backport Compat 2.4
+- Vanity: Aesthetic Armory 1.1.1, with Vanity: Core 5.0.3
+- Vanity: Colossal Weapons 1.0.2, with Vanity: Core 5.0.3
+- Vanity: Statue Decoration 1.0, with Vanity: Core 5.0.3
+- Via Romana: Infrastructure-Driven Fast Travel 2.2.3+1.21.1-neoforge, with Data Anchor 2.0.0.18-neoforge, Moonlight Lib 1.21.1-3.9.2
+- Wakes Reforged 1.4.1
+- wd's Selling Bin 1.6-NEOFORGE-1.21.1
+- Wisp's Colourful Wildflowers 1.0.0
+- Wizards (RPG Series) 3.1.3+1.21.1-neoforge, with Armor Model API 1.1.0+1.21.1-neoforge, Structure Pool API 1.2.1+1.21.1-neoforge
+- YetAnotherConfigLib (YACL) 3.8.2+1.21.1-neoforge
+
+### Settings
+- config/DistantHorizons.toml added
+- config/bookofdragons-common.toml added
+- config/fml.toml added
+- config/modernfix-mixins.properties added
+- config/seedgen.json added
+- config/simplecorpse-server.toml added
+- config/terralith.json added
+- config/via_romana.json added
+- icon.png added

@@ -1,0 +1,23 @@
+{
+  "name": "Kaleidoscope Grilling",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "LPZkep5R",
+      "slug": "kaleidoscope-grilling",
+      "versionId": "ao5iN7Jb",
+      "versionNumber": "1.1.1",
+      "filename": "kaleidoscope_grilling-1.1.1-neoforge1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LPZkep5R/versions/ao5iN7Jb/kaleidoscope_grilling-1.1.1-neoforge1.21.1.jar",
+      "sha1": "fe584c6a1affd3ff4a6f3a7c1536958da97c1f14",
+      "sha512": "4ca960b7dc97e5a1f52844076d950b2e455a3b230dc4ce3f880be955cb580ed0c1f2d2cc70fd8ffb14e189722371ac88d999f0d15f77139cb06c72bf97c1dd28",
+      "fileSize": 3245725
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

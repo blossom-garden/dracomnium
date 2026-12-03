@@ -1,0 +1,22 @@
+{
+  "name": "Harvest Sweep",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1844526",
+      "slug": "harvest-sweep",
+      "versionId": "9947800",
+      "versionNumber": "Harvest Sweep 1.0.0 (NeoForge, 1.21.1)",
+      "filename": "harvestsweep-1.0.0-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9947/800/harvestsweep-1.0.0-1.21.1-neoforge.jar",
+      "sha1": "6c25611df683eec6af08b672f36545782a4ab692",
+      "fileSize": 514632
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

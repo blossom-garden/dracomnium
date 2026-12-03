@@ -1,0 +1,23 @@
+{
+  "name": "Book of Dragons",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "fJee0CPJ",
+      "slug": "book-of-dragons",
+      "versionId": "j1PQ6mlI",
+      "versionNumber": "1.4.2-1.21.1",
+      "filename": "bookofdragons-1.4.2-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fJee0CPJ/versions/j1PQ6mlI/bookofdragons-1.4.2-1.21.1.jar",
+      "sha1": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096",
+      "sha512": "1335a6867da280aebf540a855a4f08fcc2776838cc71f21fc01ace86fa83a1326ca239c5853ce763e421fa0b26cd8a21b8c862aee30b97babf3a3a7ae2d3d7eb",
+      "fileSize": 13711192
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Kaleidoscope Cookery",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "v17FatAc",
+      "slug": "kaleidoscope-cookery",
+      "versionId": "COtTVhOl",
+      "versionNumber": "1.7.0-neoforge+mc1.21.1",
+      "filename": "kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar",
+      "sha1": "e2ae2226f5fc0e79d48448ee6d77eeaf8714deb3",
+      "sha512": "426dcca05c564c1235caf90382222d76bedfe82bc788ac744b16025808d8192899f9b33db1425b5e083c73851428edd7ed02a3212f687c7f309f0a2ce56ea2cf",
+      "fileSize": 3696498
+    }
+  },
+  "dependents": [
+    "1835480",
+    "Evdx2Me1",
+    "LPZkep5R"
+  ],
+  "optionalDependents": [
+    "NCXwQVxD"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

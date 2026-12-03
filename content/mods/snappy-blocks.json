@@ -1,0 +1,22 @@
+{
+  "name": "Snappy Blocks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1779874",
+      "slug": "snappy-blocks",
+      "versionId": "9954568",
+      "versionNumber": "Snappy Blocks 0.0.69 (NeoForge, 1.21, 1.21.1)",
+      "filename": "snappy_blocks-0.0.69-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9954/568/snappy_blocks-0.0.69-1.21.1-neoforge.jar",
+      "sha1": "a86b6c1011c34663e3765415c4b3fd829774e989",
+      "fileSize": 733498
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

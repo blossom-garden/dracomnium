@@ -1,0 +1,23 @@
+{
+  "name": "Fresh Animations: Creepers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AhPf2E1u",
+      "slug": "fresh-animations-creepers",
+      "versionId": "b90eVujh",
+      "versionNumber": "2.2.0",
+      "filename": "FA+Creepers-v2.2.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/AhPf2E1u/versions/b90eVujh/FA%2BCreepers-v2.2.zip",
+      "sha1": "c65e34ee299998d39bec9178f6793af1099733fa",
+      "sha512": "881984168c933f263550bded400157c70e12dabd0c5b6b37bec9fc24189d3ba4f4d234e257d2ef842b287889acadc060266ff6e4031b46a98f803d4b2cf4a8a5",
+      "fileSize": 81283
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

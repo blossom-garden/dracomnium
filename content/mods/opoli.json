@@ -1,0 +1,25 @@
+{
+  "name": "Overgrown's Apoli",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "i2NQbLvK",
+      "slug": "opoli",
+      "versionId": "EogJPdki",
+      "versionNumber": "1.139.0",
+      "filename": "apoli-1.139.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/i2NQbLvK/versions/EogJPdki/apoli-1.139.0.jar",
+      "sha1": "ca5dd3f0308626aa6635b579d40a46af8be7df63",
+      "sha512": "85343f21a9605ed478874dd523ffee5d75c5219bcb9869c4473a9ef396c9472dcdf19aefe4384573c26a079281ff04076629f5649b74bc508e1cafa3ab9a105e",
+      "fileSize": 4708641
+    }
+  },
+  "dependents": [
+    "tYolxBPN"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

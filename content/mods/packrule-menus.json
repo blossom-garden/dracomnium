@@ -1,0 +1,26 @@
+{
+  "name": "Datapack/Gamerule Menus",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "TR0G6vEd",
+      "slug": "packrule-menus",
+      "versionId": "TfHpNPgv",
+      "versionNumber": "2.2.0+1.21",
+      "filename": "packrule-menus-2.2.0+1.21.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TR0G6vEd/versions/TfHpNPgv/packrule-menus-2.2.0%2B1.21.jar",
+      "sha1": "4767098345343ddd55a319732c990cbc6c6a3040",
+      "sha512": "5ce3eb3c0717f0304f55b3512b5ed66f5901695733e32f0f0fcd5169f3113a7a990982899acc2a8816c85bcf8a1df1ef6be93c65bc4a6934bddc5f907a4dc39d",
+      "fileSize": 48371
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "BTORUTmf"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

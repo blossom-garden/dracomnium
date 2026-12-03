@@ -1,0 +1,23 @@
+{
+  "name": "Custom Biome Saplings",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CYGkXnUb",
+      "slug": "terralith-biome-saplings",
+      "versionId": "jyLDOcvy",
+      "versionNumber": "1.1.6+mod",
+      "filename": "terralith-biome-saplings-1.1.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CYGkXnUb/versions/jyLDOcvy/terralith-biome-saplings-1.1.6.jar",
+      "sha1": "e64015de95eb6d17ca4c72ae61389cb1679bd426",
+      "sha512": "948b1e4ced7ea15a21bc7af78feebc32e31a23d5619bfff8c4efa6b9560e402c11e11bb5ba238d8a2940b20cad5d32adb5cc733c2c51b2949f6b5c962295a524",
+      "fileSize": 341464
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

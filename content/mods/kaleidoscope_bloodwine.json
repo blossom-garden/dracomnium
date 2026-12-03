@@ -1,0 +1,23 @@
+{
+  "name": "Kaleidoscope_bloodwine",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CrMZMaFM",
+      "slug": "kaleidoscope_bloodwine",
+      "versionId": "uKmexHeV",
+      "versionNumber": "1.1.0",
+      "filename": "kaleidoscope_bloodwine-1.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CrMZMaFM/versions/uKmexHeV/kaleidoscope_bloodwine-1.1.0.jar",
+      "sha1": "a6949c4262c7ccc77458eaf27513f1bfa0b47f56",
+      "sha512": "de0a8d6a3b9b774ad450bccd9a307153e8af3fb10788a405c85bdbea84bbb1ea91c534f7fb98a1d5204f3b4a936e09f95340839102b0a117aadaac22abd0ed71",
+      "fileSize": 150943
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

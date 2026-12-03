@@ -1,0 +1,23 @@
+{
+  "name": "Overgrown's Origins",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "tYolxBPN",
+      "slug": "overgrowns-origins",
+      "versionId": "MZZaxgv3",
+      "versionNumber": "1.53.0",
+      "filename": "origins-1.53.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/tYolxBPN/versions/MZZaxgv3/origins-1.53.0.jar",
+      "sha1": "dd3b0cee4b17b7ca3fcf3d448b1afc11f97cd536",
+      "sha512": "9f1497d935db54834f9afea26a75c4058221bbccecbd0c1ff687d96a4a17acf0dd649ed57e824129e5ff0aa930bea8edb2163b40121177c56e1e20fe437950ff",
+      "fileSize": 706509
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

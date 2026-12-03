@@ -1,0 +1,23 @@
+{
+  "name": "Spyglass Astronomy Sync",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "idODwPra",
+      "slug": "spyglass-astronomy-sync",
+      "versionId": "tUJCayZ6",
+      "versionNumber": "1.0.0+1.21.8",
+      "filename": "spyglass-astronomy-sync-1.0.0+1.21.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/idODwPra/versions/tUJCayZ6/spyglass-astronomy-sync-1.0.0%2B1.21.8.jar",
+      "sha1": "7356d28bf6e79495100ee1fb66df6a446791a2e6",
+      "sha512": "cec60fb4edf8f29490001bc744be00a5112dd9a182c1a2171043a1663ddfcefcd0bd7093a8874b0d5463cbca5d0ff42d621fe16f016c33f6df24eb5f21bc8931",
+      "fileSize": 61353
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

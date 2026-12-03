@@ -1,0 +1,22 @@
+{
+  "name": "Country Roads",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1777943",
+      "slug": "country-roads",
+      "versionId": "9967958",
+      "versionNumber": "Country Roads 1.0.0-beta.10 (NeoForge, 1.21.1)",
+      "filename": "countryroads-1.0.0-beta.10-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9967/958/countryroads-1.0.0-beta.10-1.21.1-neoforge.jar",
+      "sha1": "77c23b0bc5471b4060b6c5231c405409dea36ee8",
+      "fileSize": 784737
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

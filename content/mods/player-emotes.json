@@ -1,0 +1,23 @@
+{
+  "name": "Player Emotes",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "TfUCUpDy",
+      "slug": "player-emotes",
+      "versionId": "L2nfs864",
+      "versionNumber": "2.0.3+1.21.1-neoforge",
+      "filename": "playeremotes-neoforge-2.0.3+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TfUCUpDy/versions/L2nfs864/playeremotes-neoforge-2.0.3%2B1.21.1.jar",
+      "sha1": "40b3ddff1a2c5b50fcc8d5b733978935ab2457cb",
+      "sha512": "0dae8fa7f29c0e819814629b82863d73c1e81c73f4fb8ad8a3285c0be78c5a5f5aa6c1d0d2354601f775ab19decc710a7f88055d82b53f78aa29a6f361e2d262",
+      "fileSize": 454915
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

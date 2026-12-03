@@ -1,0 +1,23 @@
+{
+  "name": "SeamlessChunks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "MslYld7M",
+      "slug": "schunks",
+      "versionId": "U9AicWcu",
+      "versionNumber": "0.1.0-beta.7+1.21.1-neoforge",
+      "filename": "seamlesschunks-neoforge-0.1.0-beta.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/MslYld7M/versions/U9AicWcu/seamlesschunks-neoforge-0.1.0-beta.7.jar",
+      "sha1": "c66ba3df2eee81682e4fc57c6df8c0d0e45a020c",
+      "sha512": "1f93fdc4d3b9fc545a1b10e89746568832ed8e32286acfe42b2d36e0011af225312345af94e08052f236b9513d7e0318a67ebe48981d364a934532d2d8509c19",
+      "fileSize": 61668
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

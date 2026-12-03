@@ -1,0 +1,22 @@
+{
+  "name": "Living Wind",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1743716",
+      "slug": "living-wind",
+      "versionId": "9974590",
+      "versionNumber": "v1.4.2 - [NeoForge 1.21.1]",
+      "filename": "LivingWind-NeoForge-1.21.1-v1.4.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9974/590/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
+      "sha1": "b146d92e4526d2433fbc135b077e65c156009e0b",
+      "fileSize": 20471037
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

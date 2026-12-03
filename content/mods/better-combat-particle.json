@@ -1,0 +1,23 @@
+{
+  "name": "Better Combat Particle",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Nc3f2m7t",
+      "slug": "better-combat-particle",
+      "versionId": "ei0rju1s",
+      "versionNumber": "0.0.2-1.21.1",
+      "filename": "bc_particle-0.0.2-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Nc3f2m7t/versions/ei0rju1s/bc_particle-0.0.2-1.21.1.jar",
+      "sha1": "1a67aaa8c93a5b01f8514386f24e6acf1baf0409",
+      "sha512": "d9db4cdb9377e2c2c6f458370f414d26958ae6f7bc2559de44cf436d0484688b60516d9f88576b23862b2df12a3fb9599ee4b40dea11046c6adf537b3ba867c4",
+      "fileSize": 391062
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

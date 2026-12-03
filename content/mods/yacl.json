@@ -1,0 +1,34 @@
+{
+  "name": "YetAnotherConfigLib (YACL)",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1eAoo2KR",
+      "slug": "yacl",
+      "versionId": "QmZ6hqcE",
+      "versionNumber": "3.7.0+1.21.1-neoforge",
+      "filename": "yet_another_config_lib_v3-3.7.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1eAoo2KR/versions/QmZ6hqcE/yet_another_config_lib_v3-3.7.0%2B1.21.1-neoforge.jar",
+      "sha1": "3f2162d6159ee1acaaf99ce9f7bdebe7cb5e83ac",
+      "sha512": "e10936103cc53ba356ff29acb20580c29ec23f62d1b10bcd690d6e3eae53e60d6d9c0923e237aaac8e3a70956f3da415501c358d810e8ae9ad85b9ce3963b199",
+      "fileSize": 1111061
+    }
+  },
+  "dependents": [
+    "IyHq05yB",
+    "MslYld7M",
+    "ZLBHdIxU",
+    "tNmWwdI2"
+  ],
+  "optionalDependents": [
+    "72RRCWM6",
+    "LIqveQm1",
+    "S3D3QF0M",
+    "UaizcMKP"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Packed Packs",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8Pq6Exn2",
+      "slug": "packed-packs",
+      "versionId": "U0FYRG2s",
+      "versionNumber": "2.4.0+1.21.1",
+      "filename": "packed_packs-neoforge-2.4.0+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/U0FYRG2s/packed_packs-neoforge-2.4.0%2B1.21.1.jar",
+      "sha1": "bedaeb4075fe9283701cfb5e43dadc55e46ad4cd",
+      "sha512": "fe9bea567f79638a8caf3a4866a1451efa870a6ec39234fff254db70b6bd49a0e70db8cee43adc1a07823e415408a97fa39440a365c02f36c9f6a05f4f8e471c",
+      "fileSize": 993283
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

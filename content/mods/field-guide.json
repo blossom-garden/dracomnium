@@ -1,0 +1,23 @@
+{
+  "name": "Field Guide",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "72RRCWM6",
+      "slug": "field-guide",
+      "versionId": "yMZpBPk7",
+      "versionNumber": "1.27.1+1.21.1-neoforge",
+      "filename": "fieldguide-1.27.1+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/72RRCWM6/versions/yMZpBPk7/fieldguide-1.27.1%2B1.21.1-neoforge.jar",
+      "sha1": "5695c7d50788bb522c25b9192ec025693135f557",
+      "sha512": "1539abe94851f1154969d78cb1689fd4e42b8467b945177fc244b2b45905f468abd9af066221464cdd8db64e2dbbef23433e86fa3f48fe09f3c90de2b2a7289f",
+      "fileSize": 1342561
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

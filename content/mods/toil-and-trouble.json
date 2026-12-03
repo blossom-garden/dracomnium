@@ -1,0 +1,23 @@
+{
+  "name": "Toil and Trouble",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "67iT29W2",
+      "slug": "toil-and-trouble",
+      "versionId": "cweMFXSb",
+      "versionNumber": "1.6.3+1.21.1-neoforge",
+      "filename": "toil_and_trouble-1.6.3+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/67iT29W2/versions/cweMFXSb/toil_and_trouble-1.6.3%2B1.21.1-neoforge.jar",
+      "sha1": "9376982ff47ac2c8f7db0af64481e1814b303369",
+      "sha512": "a2fbfbf513b8215054c187fd1aabb9a54d0dc755ca4765d74a6ba4f803a2bcd69c3b6f69ebaab0303467031a00d211bb790ddb3dde23ab2fba0a9abc382f605b",
+      "fileSize": 465055
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

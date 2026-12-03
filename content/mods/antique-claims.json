@@ -1,0 +1,23 @@
+{
+  "name": "Antique Claims",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HPqJ1Siw",
+      "slug": "antique-claims",
+      "versionId": "iadFfoL8",
+      "versionNumber": "1.0.0",
+      "filename": "antique_claims-neoforge-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HPqJ1Siw/versions/iadFfoL8/antique_claims-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "81f6707c13bfc2303ba7e971ded097d407721dfc",
+      "sha512": "8d2a4d9a3c25f23cd735999b7572611e0dd849a47d1576bc8718d35b1e3555f484b72c53bd35b268a58cc83caf1666ba15826671a984294b5d066f3b6c98838d",
+      "fileSize": 30659
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Spyglass Astronomy",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "EdBSdqge",
+      "slug": "spyglass-astronomy",
+      "versionId": "GByywrgz",
+      "versionNumber": "1.0.13",
+      "filename": "spyglass_astronomy-1.0.13-mc1.21+.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/EdBSdqge/versions/GByywrgz/spyglass_astronomy-1.0.13-mc1.21%2B.jar",
+      "sha1": "7b95897976680ddf88732e7561cadb628ec1157c",
+      "sha512": "12c0a8abec20ce906fabcf081a67746b9e841f8527e666b3e5f107678a3ceb2cf5f33fcd48fc1328c1b7c94c24a6b9f18d96b834a1f05cb3177ad5d96ea43ff6",
+      "fileSize": 278798
+    }
+  },
+  "dependents": [
+    "idODwPra"
+  ],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

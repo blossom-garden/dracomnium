@@ -1,0 +1,22 @@
+{
+  "name": "Realistic Waves",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1616111",
+      "slug": "realistic-waves",
+      "versionId": "9553263",
+      "versionNumber": "Whitecap 2.4.2 (NeoForge 1.21.1)",
+      "filename": "whitecap-2.4.2-neoforge-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9553/263/whitecap-2.4.2-neoforge-1.21.1.jar",
+      "sha1": "00c1e60c7fce7d8de0f8e274ef84c1ee3bc96960",
+      "fileSize": 2051381
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

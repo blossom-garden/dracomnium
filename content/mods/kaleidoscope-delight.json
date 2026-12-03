@@ -1,0 +1,22 @@
+{
+  "name": "Kaleidoscope Delight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1835480",
+      "slug": "kaleidoscope-delight",
+      "versionId": "9852761",
+      "versionNumber": "Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)",
+      "filename": "kaleidoscope-delight-1.0.0-neoforge-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9852/761/kaleidoscope-delight-1.0.0-neoforge-1.21.1.jar",
+      "sha1": "956f29d26f74e4df0755ffab9e582fd5cbb7aebf",
+      "fileSize": 62908
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

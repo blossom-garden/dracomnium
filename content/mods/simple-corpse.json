@@ -1,0 +1,23 @@
+{
+  "name": "Simple Corpse",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "l2IanFwi",
+      "slug": "simple-corpse",
+      "versionId": "SvVoXyMO",
+      "versionNumber": "1.9.1",
+      "filename": "simplecorpse-1.21.1-1.9.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/l2IanFwi/versions/SvVoXyMO/simplecorpse-1.21.1-1.9.1.jar",
+      "sha1": "d0a819f2934dd8ad5d7f0637054cccbe539d1d97",
+      "sha512": "68d49418a61bb15a2d4566ea6314261098ffd7802806ea1fa076bc2c50e756613a9a4592ec7706953d750fa9bed329deed7a30d336349d46eb4f475d04c294ab",
+      "fileSize": 414142
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Hot Air Balloons",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1776121",
+      "slug": "hot-air-balloons",
+      "versionId": "9830227",
+      "versionNumber": "Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)",
+      "filename": "hotairballoons-0.0.31-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9830/227/hotairballoons-0.0.31-1.21.1-neoforge.jar",
+      "sha1": "958d51366450bfdeda7c4c6a4d1e673180a34ab7",
+      "fileSize": 428913
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

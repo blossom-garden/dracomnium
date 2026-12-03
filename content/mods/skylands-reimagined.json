@@ -1,0 +1,25 @@
+{
+  "name": "Sky Lands: Reimagined",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1735016",
+      "slug": "skylands-reimagined",
+      "versionId": "9736687",
+      "versionNumber": "v0.9.5.1 - [NeoForge 1.21.1]",
+      "filename": "SkyLands-Reimagined-NeoForge-1.21.1-v0.9.5.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9736/687/SkyLands-Reimagined-NeoForge-1.21.1-v0.9.5.1.jar",
+      "sha1": "5d5a5402499b784195daf2f5eb4eeaeb32de9061",
+      "fileSize": 25567733
+    }
+  },
+  "dependents": [],
+  "optionalDependents": [
+    "1743716"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

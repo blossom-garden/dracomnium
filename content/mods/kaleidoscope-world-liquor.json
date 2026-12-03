@@ -1,0 +1,23 @@
+{
+  "name": "Kaleidoscope World Liquor",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ePVLCraM",
+      "slug": "kaleidoscope-world-liquor",
+      "versionId": "aUPIRrev",
+      "versionNumber": "1.2.0-neoforge+1.21.1-fix",
+      "filename": "kaleidoscope_world_liquor-1.2.0-neoforge+1.21.1-fix.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ePVLCraM/versions/aUPIRrev/kaleidoscope_world_liquor-1.2.0-neoforge%2B1.21.1-fix.jar",
+      "sha1": "4787dc1ef402466e9b56e83806154ab7b1c96f21",
+      "sha512": "91bbd8707ce0f0822fc6baf40ef683e1556cdf6df1174519bc02d2a03a2c6e23f837f2ca26fed3cc06d0f3d9a7b3f0a005708f9bb474b70831f33d5958609938",
+      "fileSize": 2667278
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

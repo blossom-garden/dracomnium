@@ -1,0 +1,23 @@
+{
+  "name": "Immersive Gateways",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3hZmBMYA",
+      "slug": "immersive-gateways",
+      "versionId": "NqIImR3C",
+      "versionNumber": "0.0.8+1.21.1",
+      "filename": "immersive_gateways-neoforge-0.0.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3hZmBMYA/versions/NqIImR3C/immersive_gateways-neoforge-0.0.8.jar",
+      "sha1": "dafc8704cf4a21dc3b470fb5685aaf9b33d3111e",
+      "sha512": "071d5fea2a4b2d90a516c96e648f362a14b8f055042ed331e5257395ba02f3469c85e7eb2128af6aaf3770203a6eeea4b6cfd438f18d7b4a476afad2317ff694",
+      "fileSize": 513631
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Customers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "wPxoHrff",
+      "slug": "customers",
+      "versionId": "829bdO9k",
+      "versionNumber": "2.2.2",
+      "filename": "customers-neoforge-1.21.1-2.2.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/wPxoHrff/versions/829bdO9k/customers-neoforge-1.21.1-2.2.2.jar",
+      "sha1": "62fb54827e9d47df1fa1e3f89b33cc5786a9c1f1",
+      "sha512": "94e95172364d8aa1e4df9b74f9fbb8eb216def8f3a4c9c66ffe004b9effff06538be73ffa8c401a2b9aedcb30b3bfb1342796d3d42f6b0a13f95021a27cbfef7",
+      "fileSize": 1123989
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

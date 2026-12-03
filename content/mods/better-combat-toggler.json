@@ -1,0 +1,23 @@
+{
+  "name": "Better Combat Toggler",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "gMJRhvAt",
+      "slug": "better-combat-toggler",
+      "versionId": "sOyWUuSH",
+      "versionNumber": "1.2.1",
+      "filename": "bettercombattoggler-1.2.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/gMJRhvAt/versions/sOyWUuSH/bettercombattoggler-1.2.1.jar",
+      "sha1": "323d29c87a2708764721a34730f8d9fe0af235f2",
+      "sha512": "865283a0986e3f66a2c1928829e0c9915cbacedbf52f3868abed297c8cb01feddc9df0122b6c5c011df6cbf17b9bf1a3a94894ef4d4dcce12be49f019e8b3697",
+      "fileSize": 18221
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

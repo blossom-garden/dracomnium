@@ -1,0 +1,23 @@
+{
+  "name": "Simple Smithing Overhaul",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "U5TJjZc3",
+      "slug": "simple-smithing-overhaul",
+      "versionId": "MuAj0e0N",
+      "versionNumber": "2.10.8+1.21.1",
+      "filename": "simple_smithing_overhaul-neoforge-2.10.8+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/U5TJjZc3/versions/MuAj0e0N/simple_smithing_overhaul-neoforge-2.10.8%2B1.21.1.jar",
+      "sha1": "3f8e00c3268502af3d2d7249ecf3fde1cc74254a",
+      "sha512": "74cb2462b4f94e91e59d16e42f7b47005693fb153c9d532c639a704bf9e6720c3edd00554e967c03b94e674faaa36b195e7fe855902e9b5ccb565e76bc312707",
+      "fileSize": 706557
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

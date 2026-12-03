@@ -1,0 +1,22 @@
+{
+  "name": "Create: Sky",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1809901",
+      "slug": "create-sky",
+      "versionId": "9772735",
+      "versionNumber": "createsky-0.1.2.jar",
+      "filename": "createsky-0.1.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9772/735/createsky-0.1.2.jar",
+      "sha1": "f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce",
+      "fileSize": 128209
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

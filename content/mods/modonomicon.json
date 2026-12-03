@@ -1,0 +1,25 @@
+{
+  "name": "Modonomicon",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "692GClaE",
+      "slug": "modonomicon",
+      "versionId": "RKRESrQl",
+      "versionNumber": "1.21.1-1.123.2",
+      "filename": "modonomicon-1.21.1-neoforge-1.123.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/692GClaE/versions/RKRESrQl/modonomicon-1.21.1-neoforge-1.123.2.jar",
+      "sha1": "84d3fdb72ff4abfeb8e06102cc56e1e289f55d1b",
+      "sha512": "4185d008edd73eec89797b1fde628f6e775129deac9db92ac77f16e05d095683fec3440a6afa1e2e5bd2401cad5b60605cd022fa6379bf18e55723def3af6889",
+      "fileSize": 2433732
+    }
+  },
+  "dependents": [
+    "XlUm5I57"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

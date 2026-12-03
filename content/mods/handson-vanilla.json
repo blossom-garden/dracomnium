@@ -1,0 +1,23 @@
+{
+  "name": "Hands-On Vanilla",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vXV0SE04",
+      "slug": "handson-vanilla",
+      "versionId": "yVJfbss9",
+      "versionNumber": "1.2.7+1.21.1-neoforge",
+      "filename": "handson_vanilla-neoforge-1.21.1-1.2.7.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vXV0SE04/versions/yVJfbss9/handson_vanilla-neoforge-1.21.1-1.2.7.jar",
+      "sha1": "9e756d224ad08c71861e89d5e2b1cbe1c1305ce6",
+      "sha512": "584b03c29008e51ec68e34e8e2498f84c024397e3fef74c3063e78b7a494551164dd4283c45d3ce4da93a1ec74a82aa3d7ca8bb176122c60dead887b663eba73",
+      "fileSize": 669923
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

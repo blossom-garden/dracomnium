@@ -1,0 +1,23 @@
+{
+  "name": "Particular ✨ Reforged",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pYFUU6cq",
+      "slug": "particular-reforged",
+      "versionId": "me3CPlcs",
+      "versionNumber": "1.6.1",
+      "filename": "particular-1.21.1-NeoForge-1.6.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pYFUU6cq/versions/me3CPlcs/particular-1.21.1-NeoForge-1.6.1.jar",
+      "sha1": "9f87c480939ebaca453ff22414e37afdd37579a1",
+      "sha512": "3ff9ccfb5f48ab0469ac7eae0b4bec1b07bec4e8c3134f5e1357bccff10b704fd17be13d05096d461e980ff388d144a3efa3b04e9f9aeb648d60690776e30717",
+      "fileSize": 398461
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

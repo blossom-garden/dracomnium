@@ -1,0 +1,23 @@
+{
+  "name": "Let Me dress",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "sEnfUxOR",
+      "slug": "let-me-dress",
+      "versionId": "U5Ct9E8L",
+      "versionNumber": "1.0.0",
+      "filename": "let_me_dress-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/sEnfUxOR/versions/U5Ct9E8L/let_me_dress-1.0.0.jar",
+      "sha1": "007a46d806357927c60a2db06eddeec8f89b3d45",
+      "sha512": "d8cca91c5a1c1151d7a5d9d19fd3470bdc999672748320a773d674436c1dc2c72a447f9941a957d5e8a957377a45bd287d128cb43c04d41a0f2d5b9b96cf2ffa",
+      "fileSize": 128927
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

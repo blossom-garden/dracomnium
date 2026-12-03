@@ -1,0 +1,23 @@
+{
+  "name": "Kaleidoscope Fair Chopping Board",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Evdx2Me1",
+      "slug": "kaleidoscope-fairchoppingboard",
+      "versionId": "hwCutpbN",
+      "versionNumber": "1.0.0+1.21.1Neo",
+      "filename": "kaleidoscope_fairchoppingboard-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Evdx2Me1/versions/hwCutpbN/kaleidoscope_fairchoppingboard-1.0.0.jar",
+      "sha1": "52dc45d209f722fd0c5bea4a3a666e77ebe7ab0c",
+      "sha512": "8ef331b50b519836d0ac26dfba869b613c778798d4a75aef5b6990f709162e1f02b63ffe4c7cacea8cf7f64eca01d9975c6ce9d8cc4de99ea5badd2f6839cad3",
+      "fileSize": 14093
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

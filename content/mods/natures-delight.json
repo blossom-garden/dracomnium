@@ -1,0 +1,23 @@
+{
+  "name": "Nature's Delight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "18s8zHvJ",
+      "slug": "natures-delight",
+      "versionId": "hX9wpgmO",
+      "versionNumber": "1.13.2-1.21.1",
+      "filename": "natures_delight-1.13.2-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/18s8zHvJ/versions/hX9wpgmO/natures_delight-1.13.2-1.21.1.jar",
+      "sha1": "300f29d7017139e2cba0c586dbd7caec651e08e1",
+      "sha512": "fce03a90c78950534a82743223e35555b62e054a847aa6c433c27bf6aeba5cafef92ccc3a3d17463614fdf881bc348d8844e17245c8d9c9d3bfa96084372cfb3",
+      "fileSize": 226350
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

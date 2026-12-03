@@ -1,0 +1,26 @@
+{
+  "name": "Kaleidoscope Tavern",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "r9RZvhiJ",
+      "slug": "kaleidoscopetavern",
+      "versionId": "W9ILsQt7",
+      "versionNumber": "1.2.0-neoforge+mc1.21.1",
+      "filename": "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar",
+      "sha1": "bf026cb97921749adf6155181d2f9639d37a7261",
+      "sha512": "2481f11727ee303004d2e849739651f63bc28493a79d2e6a784f45632fc92e27ce4a43cc3b08b71740aa1f2a1879c15cc097c65d7a95d9d642c4a9958df6c473",
+      "fileSize": 1708047
+    }
+  },
+  "dependents": [
+    "BrGJp2pm",
+    "ePVLCraM"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

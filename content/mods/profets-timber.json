@@ -1,0 +1,22 @@
+{
+  "name": "Profet's Timber",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1709833",
+      "slug": "profets-timber",
+      "versionId": "9965282",
+      "versionNumber": "Timber 2.4.0 (NeoForge, 1.21.1)",
+      "filename": "vanilla_timber-2.4.0-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9965/282/vanilla_timber-2.4.0-1.21.1-neoforge.jar",
+      "sha1": "32659dcb8f9fd02c5bc66223f64daa08c3fd58fa",
+      "fileSize": 1082712
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "RPG Mob Levelling",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "4vJTV6fN",
+      "slug": "rpg-mob-levelling",
+      "versionId": "8ojX2KVU",
+      "versionNumber": "1.0",
+      "filename": "rpg_mob_levelling-1.0-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4vJTV6fN/versions/8ojX2KVU/rpg_mob_levelling-1.0-neoforge-1.21.1.jar",
+      "sha1": "568546a75b022976099cf8bd608353fd8ed55a36",
+      "sha512": "4bbba5e45498c166b045599612134a15d990781300da4fc62f5bd993998ce6bcf2f2975a5e5e6db82f9c6645aa4ddc0ee7ad9a766d0b6a40a2b8755f8fcb9527",
+      "fileSize": 370593
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

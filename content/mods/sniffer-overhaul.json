@@ -1,0 +1,23 @@
+{
+  "name": "Sniffer Overhaul",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "X9F3jfdj",
+      "slug": "sniffer-overhaul",
+      "versionId": "tPtRx9sA",
+      "versionNumber": "1.2.5",
+      "filename": "snifferoverhaulneoforge-1-2-4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/X9F3jfdj/versions/tPtRx9sA/snifferoverhaulneoforge-1-2-4.jar",
+      "sha1": "58ad86fdf933d3d270327f4cf99b73e73b04b7fa",
+      "sha512": "58105cce123dc1ef3841c16616e2ac1d788b6ae963d8d2dffb495e37e2bc5ddd8d1ae62db0bb4bf2ba56321de04d37e6a29d557c55ddfe8b71e946ae4fb93ab3",
+      "fileSize": 242980
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

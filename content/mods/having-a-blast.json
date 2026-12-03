@@ -1,0 +1,22 @@
+{
+  "name": "Having a Blast",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1715908",
+      "slug": "having-a-blast",
+      "versionId": "9972496",
+      "versionNumber": "Having a Blast 0.2.13 (NeoForge, 1.21.1)",
+      "filename": "havingablast-0.2.13-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9972/496/havingablast-0.2.13-1.21.1-neoforge.jar",
+      "sha1": "f01cca3f2a49ad0489ce8be75069ccd55fc6c641",
+      "fileSize": 624356
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

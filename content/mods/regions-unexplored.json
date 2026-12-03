@@ -1,0 +1,23 @@
+{
+  "name": "Regions Unexplored",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Tkikq67H",
+      "slug": "regions-unexplored",
+      "versionId": "M9SMxdTX",
+      "versionNumber": "0.6.3-neoforge-21.1",
+      "filename": "regions-unexplored-0.6.3-neoforge-21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Tkikq67H/versions/M9SMxdTX/regions-unexplored-0.6.3-neoforge-21.1.jar",
+      "sha1": "adf717dbb032ccaf7d100c0ba71bdea0fb21755a",
+      "sha512": "744b7c37cfc7613c0c5f8507a309f61adcb117ab4ac1c572ea7b167fa7bc64d6ab0096ef7a1f0be7d33c0614cf01f76b88f25cf35936040938930c82c8f42501",
+      "fileSize": 6641783
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

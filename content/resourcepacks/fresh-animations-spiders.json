@@ -1,0 +1,23 @@
+{
+  "name": "Fresh Animations: Spiders",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "aqKnWmBf",
+      "slug": "fresh-animations-spiders",
+      "versionId": "KGZz80AO",
+      "versionNumber": "2.3.1",
+      "filename": "FA+Spiders-v2.3.1.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/aqKnWmBf/versions/KGZz80AO/FA%2BSpiders-v2.3.1.zip",
+      "sha1": "10d35fc5cc230c1496aff6e63d36994b97685cf3",
+      "sha512": "655289f8fd0e4329e760a34b31a2034acc3686dca95b9d9b74c54f79869c7ad64932173e1b40495459b6684455aafcae6e6f3fbaf256caefea56721456d494c5",
+      "fileSize": 78134
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

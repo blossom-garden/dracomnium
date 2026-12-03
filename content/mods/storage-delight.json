@@ -1,0 +1,23 @@
+{
+  "name": "Storage Delight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "LTTvOp5L",
+      "slug": "storage-delight",
+      "versionId": "7I2UUB9l",
+      "versionNumber": "26.09.17-1.21-neoforge",
+      "filename": "storagedelight-26.09.17-1.21-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LTTvOp5L/versions/7I2UUB9l/storagedelight-26.09.17-1.21-neoforge.jar",
+      "sha1": "1efd4c49d6f285001dae886c69fee72cd97f9945",
+      "sha512": "9acf5df836d82c2ca7a58efa6fd3848516d64b7de75b71a7b9a85d256aedd9c2e587f436067498a6542af2ac1fd818b2c11fa008d994fa8309e5805c0256c150",
+      "fileSize": 837755
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

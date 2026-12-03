@@ -1,0 +1,25 @@
+{
+  "name": "Starcatcher",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "h2jXvxNR",
+      "slug": "starcatcher",
+      "versionId": "RUmcTvmP",
+      "versionNumber": "4.4-NEOFORGE-1.21.1",
+      "filename": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/h2jXvxNR/versions/RUmcTvmP/starcatcher-4.4-NEOFORGE-1.21.1.jar",
+      "sha1": "160a6fd24a4dac04a9185efeb261cd8846895dcc",
+      "sha512": "30f9dd7b0072df00de4f05d225d50ab33b6f28190d2641726c238a76ae528734c5dbb9667aa562d7c517d39b1e7846255b25e6e71d407d244d3802ae41d62587",
+      "fileSize": 5157031
+    }
+  },
+  "dependents": [
+    "NCXwQVxD"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "RPG Series Compat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "AbUwaVLF",
+      "slug": "rpg-series-compat",
+      "versionId": "6oKpTubm",
+      "versionNumber": "rpgseriescompat-1.21",
+      "filename": "rpgseriescompat1.21.1-1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/AbUwaVLF/versions/6oKpTubm/rpgseriescompat1.21.1-1.0.jar",
+      "sha1": "f880cbd66d1525be72c0939d495cb71fe2a56e87",
+      "sha512": "bcf3a70d47571d0283ae1667db7681130de0b79e84b2c6252d62ce2664c816addf6c3b2fb1da5c496a9fee277f9b9b6a1eb4282d8d8e95be4790def8d54f41d3",
+      "fileSize": 38388
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

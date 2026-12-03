@@ -1,0 +1,23 @@
+{
+  "name": "ReArm: Combat Overhaul",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NHzN2FGz",
+      "slug": "rearm",
+      "versionId": "2T1oQ5Ad",
+      "versionNumber": "2.5.10+1.21.1",
+      "filename": "rearm-neoforge-2.5.10+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NHzN2FGz/versions/2T1oQ5Ad/rearm-neoforge-2.5.10%2B1.21.1.jar",
+      "sha1": "cf2c8fb750b4fb584a0a3aabd4b56605c675e20e",
+      "sha512": "650f78d3ee546adbbe48645b759a664b96a58bc3d3b8238631b7429f2cc30b52ccea54cb3859cfed402b3f8277a16df5557d2a1c26bdb1d7ec767eb3f1ac806e",
+      "fileSize": 323462
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

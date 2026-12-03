@@ -1,0 +1,23 @@
+{
+  "name": "Builder's Delight",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CAASGC7r",
+      "slug": "builders-delight",
+      "versionId": "WProUwr3",
+      "versionNumber": "1.4",
+      "filename": "BuildersDelight-1.21.1-v.1.4.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CAASGC7r/versions/WProUwr3/BuildersDelight-1.21.1-v.1.4.jar",
+      "sha1": "0e74e7ec6fbb2475374ded9db4dd3a3ecf48df96",
+      "sha512": "4fa58ce18bf70ca52f08247c6e77797d76b9f14f512ceb4af4f37622b71e7b42130465762212a2017d9eca241b713e8193e45865ab8bcbdd4da57cf5b1af1422",
+      "fileSize": 5422119
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Goulden's Vanilla Backpack",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "YOzxDxcO",
+      "slug": "gouldens-vanilla-backpack",
+      "versionId": "C21MMqBB",
+      "versionNumber": "1.1",
+      "filename": "gouldensvanillabackpack-neo1.21.1-1.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/YOzxDxcO/versions/C21MMqBB/gouldensvanillabackpack-neo1.21.1-1.1.jar",
+      "sha1": "f32a6b1b0a5dc0ab62693ed4d42615ba771c5742",
+      "sha512": "2c936ad3ecb667021763f06a8d3fcf6246469659d9c40932bd46c47ab6951e55ba69893e2908bd21e7babfb9c09ea6b0c6547630d1e4048a873319f7c79fdd54",
+      "fileSize": 228461
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

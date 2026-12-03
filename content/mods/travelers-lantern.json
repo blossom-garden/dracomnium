@@ -1,0 +1,22 @@
+{
+  "name": "Traveler's Lantern",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1717907",
+      "slug": "travelers-lantern",
+      "versionId": "9964156",
+      "versionNumber": "Traveler's Lantern 0.4.2 (NeoForge, 1.21, 1.21.1)",
+      "filename": "travelers_lantern-0.4.2-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9964/156/travelers_lantern-0.4.2-1.21.1-neoforge.jar",
+      "sha1": "e7bc1543dff0e1005c8ffacf1abd6c8e2f24e8c5",
+      "fileSize": 406482
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

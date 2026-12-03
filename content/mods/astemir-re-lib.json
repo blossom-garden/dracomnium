@@ -1,0 +1,25 @@
+{
+  "name": "Astemir Re Lib",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xMZpvyiF",
+      "slug": "astemir-re-lib",
+      "versionId": "sRcfgtNX",
+      "versionNumber": "NeoForge-1.21.1-1.2.988-SNAPSHOT",
+      "filename": "astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xMZpvyiF/versions/sRcfgtNX/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
+      "sha1": "71f63725048a167a697f9179a9582d8d7b0bd957",
+      "sha512": "65ff041217891d7a3cf5716fb853280a3cf7e1eaa410907d46c91ad4de2e5f2ec8a8cec8f6c69ab0fd2848600a478d0f868ba4433ff6fbe82b3b50743f78a552",
+      "fileSize": 1142309
+    }
+  },
+  "dependents": [
+    "RQU6eQq9"
+  ],
+  "clientSide": "unknown",
+  "serverSide": "unknown"
+}

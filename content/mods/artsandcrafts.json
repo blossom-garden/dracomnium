@@ -1,0 +1,25 @@
+{
+  "name": "Arts & Crafts",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "JI9mEkvq",
+      "slug": "artsandcrafts",
+      "versionId": "V3ejW6pn",
+      "versionNumber": "1.21.1-V1.6.1",
+      "filename": "arts_and_crafts-neoforge-1.21.1-1.6.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/JI9mEkvq/versions/V3ejW6pn/arts_and_crafts-neoforge-1.21.1-1.6.1.jar",
+      "sha1": "b3f2ed2078e1d908aa55fe6738f5e087c4b80ece",
+      "sha512": "0f39d6e0aafd1067e867b56a58d977b024772db03524519596d99d5ae433cd9799ef129582716aea4195d29943056a0321ef9a30e66cb1390e0dbfbf0ba94111",
+      "fileSize": 4547904
+    }
+  },
+  "dependents": [
+    "ZfodBJRZ"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

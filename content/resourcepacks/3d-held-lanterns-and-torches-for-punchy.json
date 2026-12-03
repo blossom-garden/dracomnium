@@ -1,0 +1,23 @@
+{
+  "name": "3D Held Lanterns and Torches for Punchy!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZXHcYeWf",
+      "slug": "3d-held-lanterns-and-torches-for-punchy",
+      "versionId": "pINLoI4F",
+      "versionNumber": "1.1",
+      "filename": "3D Handheld Lanterns and Torches.zip",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZXHcYeWf/versions/pINLoI4F/3D%20Handheld%20Lanterns%20and%20Torches.zip",
+      "sha1": "415b13132e2764d92b6f1f1ff1117b947e7eec60",
+      "sha512": "d0469f65d29d53ac8c92f4bb07d4e37926bb8fd7664796709761f591e92d1e67c767d3e27913831b0d3e016203c3fa959ab3399f6961ecfbe5bc87cb69d1cbc5",
+      "fileSize": 79059
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

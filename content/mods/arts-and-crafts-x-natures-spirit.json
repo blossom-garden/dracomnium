@@ -1,0 +1,23 @@
+{
+  "name": "Arts & Crafts x Nature's Spirit",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ZfodBJRZ",
+      "slug": "arts-and-crafts-x-natures-spirit",
+      "versionId": "ScJdgctn",
+      "versionNumber": "NF-1.21.1-V1.6.0",
+      "filename": "arts_and_crafts_ns-neoforge-1.21.1-1.6.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ZfodBJRZ/versions/ScJdgctn/arts_and_crafts_ns-neoforge-1.21.1-1.6.0.jar",
+      "sha1": "f173c13ab64cf1926439469b68d1846459a6e0d8",
+      "sha512": "c8899d9bd8ed965deeeb421d32da748dba367e2fa62dbca7edc8dfab5f6f66b73755424064d39ff0a6881d5d2ae4b503617fa211ef4d8bae404702db2ef26499",
+      "fileSize": 1040743
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

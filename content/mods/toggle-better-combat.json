@@ -1,0 +1,22 @@
+{
+  "name": "Toggle Better Combat",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1750743",
+      "slug": "toggle-better-combat",
+      "versionId": "9236745",
+      "versionNumber": "togglebettercombat-neoforge-1.0.0+1.21.1.jar",
+      "filename": "togglebettercombat-neoforge-1.0.0+1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9236/745/togglebettercombat-neoforge-1.0.0%2b1.21.1.jar",
+      "sha1": "8b9bc53336fd4da0c29a9c26fdedc160e4c0990d",
+      "fileSize": 89528
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

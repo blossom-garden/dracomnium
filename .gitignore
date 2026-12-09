@@ -66,7 +66,7 @@ overrides/.spyglass_astronomy/
 overrides/defaultconfigs/
 overrides/villagerpacks/
 mods/nautilus*
-mods/penchant-*forge*
+content/mods/penchant-*forge*
 config/streamsreflowing/
 streamsreflowing/
 exposures

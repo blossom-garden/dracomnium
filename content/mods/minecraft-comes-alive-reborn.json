@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "1W98a849",
       "slug": "minecraft-comes-alive-reborn",
-      "versionId": "S2Ln2tIn",
-      "versionNumber": "7.7.36+1.21.1",
-      "filename": "mca-neoforge-7.7.36-beta.3+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/1W98a849/versions/S2Ln2tIn/mca-neoforge-7.7.36-beta.3%2B1.21.1.jar",
-      "sha1": "837241e4da732733c307b7385e14d9ec8e93182f",
-      "sha512": "d001d10a3c0481cfe25fb22b89b11608bf3cf1290139edd119f3f9bf8d544c369a5a0ea57293eeac3e1390b97f8ece6d2c85f84b753f54db33c4218545356a01",
-      "fileSize": 12141510
+      "versionId": "fXVH3GEL",
+      "versionNumber": "7.8.0-beta.6+1.21.1",
+      "filename": "mca-neoforge-7.8.0-beta.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1W98a849/versions/fXVH3GEL/mca-neoforge-7.8.0-beta.6%2B1.21.1.jar",
+      "sha1": "b57e1eb0199bfe690589eb72e6d5cf785889c620",
+      "sha512": "942f1b04724441d6ff8b80439f352ce5e7b060be8037d86eda0c62d81f7e10707332d7e4a13ff6d22802149f5d2fed4ceed1a7aba4e8b3b7505384383029f60d",
+      "fileSize": 12965969
     }
   },
   "dependents": [

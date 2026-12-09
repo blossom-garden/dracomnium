@@ -1,0 +1,22 @@
+{
+  "name": "Hands-On Fishing",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1845118",
+      "slug": "hands-on-fishing",
+      "versionId": "10068461",
+      "versionNumber": "Hands-On Fishing 1.1.1+1.21.1 (NeoForge)",
+      "filename": "handson_fishing-neoforge-1.21.1-1.1.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10068/461/handson_fishing-neoforge-1.21.1-1.1.1.jar",
+      "sha1": "bb659cf3d1266db93d434895130d73de9ccbf44e",
+      "fileSize": 1278988
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

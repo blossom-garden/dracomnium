@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1715908",
       "slug": "having-a-blast",
-      "versionId": "9972496",
-      "versionNumber": "Having a Blast 0.2.13 (NeoForge, 1.21.1)",
-      "filename": "havingablast-0.2.13-1.21.1-neoforge.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9972/496/havingablast-0.2.13-1.21.1-neoforge.jar",
-      "sha1": "f01cca3f2a49ad0489ce8be75069ccd55fc6c641",
-      "fileSize": 624356
+      "versionId": "10108262",
+      "versionNumber": "Having a Blast 0.2.17 (NeoForge, 1.21.1)",
+      "filename": "havingablast-0.2.17-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10108/262/havingablast-0.2.17-1.21.1-neoforge.jar",
+      "sha1": "c15c5057360debe474f1f4a1b067fed0988a2056",
+      "fileSize": 622129
     }
   },
   "dependents": [],

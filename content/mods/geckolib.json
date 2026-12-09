@@ -1,25 +1,35 @@
 {
   "name": "Geckolib",
   "side": "auto",
-  "explicit": false,
+  "explicit": true,
   "disabled": false,
   "preferred": "modrinth",
   "sources": {
     "modrinth": {
       "id": "8BmcQJ2H",
       "slug": "geckolib",
-      "versionId": "gFmrC8Ru",
-      "versionNumber": "4.8.4",
-      "filename": "geckolib-neoforge-1.21.1-4.8.4.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/gFmrC8Ru/geckolib-neoforge-1.21.1-4.8.4.jar",
-      "sha1": "eb854c8ec53ef922a5f3877a1aa4c1ce1352e0ce",
-      "sha512": "340d96149a04c57c09485f5b1c69e7f8ec3b68223c618e38b7d84c58f4280dcba3d0e9480b8fc79735d9ef5fd7da5fc8f3081d575bf4bbcd2c44b6dcf21d98c0",
-      "fileSize": 622582
+      "versionId": "k7D9pAsm",
+      "versionNumber": "4.9.6",
+      "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "sha512": "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33",
+      "fileSize": 639024
+    },
+    "curseforge": {
+      "id": "388172",
+      "slug": "geckolib",
+      "versionId": "9939003",
+      "versionNumber": "NeoForge 1.21.1 4.9.6",
+      "filename": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9939/3/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+      "fileSize": 639024
     }
   },
   "dependents": [
-    "XlUm5I57",
-    "q2bV1Tm1"
+    "1735016",
+    "XlUm5I57"
   ],
   "clientSide": "required",
   "serverSide": "optional"

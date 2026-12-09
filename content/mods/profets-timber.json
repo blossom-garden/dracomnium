@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1709833",
       "slug": "profets-timber",
-      "versionId": "9965282",
-      "versionNumber": "Timber 2.4.0 (NeoForge, 1.21.1)",
-      "filename": "vanilla_timber-2.4.0-1.21.1-neoforge.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9965/282/vanilla_timber-2.4.0-1.21.1-neoforge.jar",
-      "sha1": "32659dcb8f9fd02c5bc66223f64daa08c3fd58fa",
-      "fileSize": 1082712
+      "versionId": "10109392",
+      "versionNumber": "Profet's Timber 2.4.36 (NeoForge, 1.21.1)",
+      "filename": "vanilla_timber-2.4.36-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10109/392/vanilla_timber-2.4.36-1.21.1-neoforge.jar",
+      "sha1": "d249be56c0b0e5e8874af250b70beb2acf031a49",
+      "fileSize": 1159281
     }
   },
   "dependents": [],

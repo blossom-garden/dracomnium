@@ -1,0 +1,22 @@
+{
+  "name": "Hands-on Thaumaturge",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1832188",
+      "slug": "hands-on-thaumaturge",
+      "versionId": "10042513",
+      "versionNumber": "handson_thaumaturge-neoforge-0.2.4+1.21.1.jar",
+      "filename": "handson_thaumaturge-neoforge-0.2.4-1.21.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10042/513/handson_thaumaturge-neoforge-0.2.4-1.21.1.jar",
+      "sha1": "37fb43353be52c09bcabe31320fc4cfa3477dbec",
+      "fileSize": 86400
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

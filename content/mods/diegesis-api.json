@@ -8,16 +8,19 @@
     "modrinth": {
       "id": "pyljrXOa",
       "slug": "diegesis-api",
-      "versionId": "BmVVo8me",
-      "versionNumber": "1.0.0-beta.21+1.21.1-neoforge",
-      "filename": "diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/pyljrXOa/versions/BmVVo8me/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
-      "sha1": "c265c054d591129dfd973c8f6358deecdd0ecab1",
-      "sha512": "269d7c90e4918328e0166723f2d9f09fc4063016676f8b9146ca66c6a9d26b6d275633cdf64ca5e668409b9454aae16303b9b9e8031757bfc82ee4464d0c51e3",
-      "fileSize": 1421902
+      "versionId": "R6bIM7wE",
+      "versionNumber": "1.0.0-beta.22+1.21.1-neoforge",
+      "filename": "diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pyljrXOa/versions/R6bIM7wE/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+      "sha1": "8a200afdbbe2415c93ab0424e7f8c46d2ae8738c",
+      "sha512": "70fa097bcbd0a993445ab3346b6b2f5ca6cf2b48996bd6da504be5ab75f651183ba6c895e0e78e3cad43f72c6be38d850684c84b0c70c247a660c7f2d9433175",
+      "fileSize": 1433711
     }
   },
   "dependents": [
+    "1832188",
+    "1845118",
+    "1848680",
     "akw8BJFr",
     "vXV0SE04"
   ],

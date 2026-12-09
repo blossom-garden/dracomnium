@@ -1,0 +1,22 @@
+{
+  "name": "Hands-On Penchant Reforged",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1848680",
+      "slug": "hands-on-penchant-reforged",
+      "versionId": "9993802",
+      "versionNumber": "handsonpenchant-neoforge-1.21.1-1.0",
+      "filename": "handsonpenchant-neoforge-1.21.1-1.0.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9993/802/handsonpenchant-neoforge-1.21.1-1.0.jar",
+      "sha1": "5be25507f1951734021189e98eec3c94940c1b39",
+      "fileSize": 19747
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

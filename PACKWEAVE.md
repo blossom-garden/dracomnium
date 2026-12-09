@@ -1,33 +1,33 @@
 # Dracomnium
 
-**Minecraft 1.21.1 · neoforge 21.1.268**, 181 mods (36 dependencies), 17 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 186 mods (33 dependencies), 17 resource packs
 
 ## Contents
 
 - [3D Held Lanterns and Torches for Punchy!](https://modrinth.com/project/3d-held-lanterns-and-torches-for-punchy) `1.1`
 - [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.16-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.9-neoforge-1.21`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.5`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.6`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
 - [Antique Atlas 4](https://modrinth.com/project/antique-atlas-4) `3.1.2+1.21`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
 - [Arts & Crafts](https://modrinth.com/project/artsandcrafts) `1.21.1-V1.6.1`
 - [Arts & Crafts x Nature's Spirit](https://modrinth.com/project/arts-and-crafts-x-natures-spirit) `NF-1.21.1-V1.6.0`
+- [Barehand better combat addon](https://www.curseforge.com/projects/1584103) `Barehand Better Combat 1.3.6 — NeoForge 1.21.1`
 - [Better Combat](https://modrinth.com/project/better-combat) `2.4.0+1.21.1-neoforge`
 - [Better Combat Particle](https://modrinth.com/project/better-combat-particle) `0.0.2-1.21.1`
 - [Better Combat Toggler](https://modrinth.com/project/better-combat-toggler) `1.2.1`
 - [Better Compatibility Checker](https://modrinth.com/project/better-compatibility-checker) `21.1.8`
 - [Better ModList](https://modrinth.com/project/better-modlist) `21.1.5`
 - [Book of Dragons](https://modrinth.com/project/book-of-dragons) `1.4.2-1.21.1`
-- [Bosses'Rise](https://modrinth.com/project/bossesrise) `2.1.2`
 - [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
 - [Burnt](https://modrinth.com/project/burnt-basic) `1.10.5.4`
 - [Chunksmith](https://modrinth.com/project/chunksmith) `5.0.0+1.21.1-neoforge`
 - [Comforts](https://modrinth.com/project/comforts) `9.0.5+1.21.1`
 - [Continuity](https://modrinth.com/project/continuity) `3.0.0+1.21.neoforge`
-- Country Roads `Country Roads 1.0.0-beta.10 (NeoForge, 1.21.1)` (curseforge)
+- [Country Roads](https://www.curseforge.com/projects/1777943) `Country Roads 1.0.0-beta.10 (NeoForge, 1.21.1)`
 - [Crate Delight](https://modrinth.com/project/crate-delight) `26.07.01-1.21-neoforge`
-- Create: Sky `createsky-0.1.2.jar` (curseforge)
+- [Create: Sky](https://www.curseforge.com/projects/1809901) `createsky-0.1.2.jar`
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Custom Biome Saplings](https://modrinth.com/project/terralith-biome-saplings) `1.1.6+mod`
 - [Customers](https://modrinth.com/project/customers) `2.2.4`
@@ -63,13 +63,17 @@
 - [Fresh Animations: Player Extension + Just Expressions](https://modrinth.com/project/fa-player-extension-plusjust-expressions) `1.2`
 - [Fresh Animations: Quivers](https://modrinth.com/project/fresh-animations-quivers) `2.3.0`
 - [Fresh Animations: Spiders](https://modrinth.com/project/fresh-animations-spiders) `2.3.1`
+- [Geckolib](https://modrinth.com/project/geckolib) `4.9.6`
 - [Goulden's Vanilla Backpack](https://modrinth.com/project/gouldens-vanilla-backpack) `1.1`
 - [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.9.0+1.21.1-neoforge`
+- [Hands-On Fishing](https://www.curseforge.com/projects/1845118) `Hands-On Fishing 1.1.1+1.21.1 (NeoForge)`
+- [Hands-On Penchant Reforged](https://www.curseforge.com/projects/1848680) `handsonpenchant-neoforge-1.21.1-1.0`
+- [Hands-on Thaumaturge](https://www.curseforge.com/projects/1832188) `handson_thaumaturge-neoforge-0.2.4+1.21.1.jar`
 - [Hands-On Vanilla](https://modrinth.com/project/handson-vanilla) `1.2.8+1.21.1-neoforge`
-- Harvest Sweep `Harvest Sweep 1.0.1 (NeoForge, 1.21.1)` (curseforge)
-- Having a Blast `Having a Blast 0.2.13 (NeoForge, 1.21.1)` (curseforge)
+- [Harvest Sweep](https://www.curseforge.com/projects/1844526) `Harvest Sweep 1.0.3 (NeoForge, 1.21.1)`
+- [Having a Blast](https://www.curseforge.com/projects/1715908) `Having a Blast 0.2.17 (NeoForge, 1.21.1)`
 - [Healing Campfire](https://modrinth.com/project/healing-campfire) `1.21.1-7.1-fabric+forge+neo`
-- Hot Air Balloons `Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)` (curseforge)
+- [Hot Air Balloons](https://www.curseforge.com/projects/1776121) `Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)`
 - [Icy's Better Horses](https://modrinth.com/project/icys-better-horses) `2.1.8`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
 - [Immersive Gateways](https://modrinth.com/project/immersive-gateways) `0.0.8+1.21.1`
@@ -77,10 +81,10 @@
 - [Immersive Overlays](https://modrinth.com/project/immersive-overlays) `1.8.9+1.21.1-neoforge`
 - [Interactive Foliage](https://modrinth.com/project/mc2-interactive-foliage) `2.3.0-neoforge+1.21.1`
 - [Item Descriptions](https://modrinth.com/project/item-descriptions) `2.8.0+1.21.1-neoforge`
-- [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
+- [Jade 🔍](https://modrinth.com/project/jade) `15.11.0+neoforge`
 - [Kaleidoscope Compat](https://modrinth.com/project/kaleidoscope-compat) `2.9.7-neoforge+mc1.21.1-Patch.2`
 - [Kaleidoscope Cookery](https://modrinth.com/project/kaleidoscope-cookery) `1.7.0-neoforge+mc1.21.1`
-- Kaleidoscope Delight `Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)` (curseforge)
+- [Kaleidoscope Delight](https://www.curseforge.com/projects/1835480) `Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)`
 - [Kaleidoscope Fair Chopping Board](https://modrinth.com/project/kaleidoscope-fairchoppingboard) `1.0.0+1.21.1Neo`
 - [Kaleidoscope Grilling](https://modrinth.com/project/kaleidoscope-grilling) `1.1.1`
 - [Kaleidoscope Nether](https://modrinth.com/project/kaleidoscope-nether) `1.1.4-neoforge+mc1.21.1`
@@ -93,12 +97,12 @@
 - [Legendary Survival Overhaul](https://modrinth.com/project/legendary-survival-overhaul) `1.21.1-2.4.7.2`
 - [Let Me dress](https://modrinth.com/project/let-me-dress) `1.0.0`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
-- Living Wind `v1.4.2 - [NeoForge 1.21.1]` (curseforge)
+- [Living Wind](https://www.curseforge.com/projects/1743716) `v1.4.2 - [NeoForge 1.21.1]`
 - [Lootr](https://modrinth.com/project/lootr) `1.21.1-1.11.38.127`
 - [Mannequins](https://modrinth.com/project/mannequins) `3.0.0-rc.1`
 - [MCA 'n' Immersive Melodies Compat](https://modrinth.com/project/mca-n-immersive-melodies-compat) `1.0.0-beta2`
 - [MCA Capitals | A Monarchy Mod for MCA Reborn](https://modrinth.com/project/capitals-a-monarchy-mod-for-mca-reborn) `1.3.5`
-- [MCA Reborn](https://modrinth.com/project/minecraft-comes-alive-reborn) `7.7.36+1.21.1`
+- [MCA Reborn](https://modrinth.com/project/minecraft-comes-alive-reborn) `7.8.0-beta.6+1.21.1`
 - [McQoy](https://modrinth.com/project/mcqoy) `0.4.1+neo-1.21`
 - [MemGuard](https://modrinth.com/project/memguard) `1.0.4`
 - [MidnightLib](https://modrinth.com/project/midnightlib) `1.10.0+1.21.1-neoforge`
@@ -107,7 +111,7 @@
 - [Monobank](https://modrinth.com/project/monobank) `1.2.0`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [More Delight (for Farmer's Delight)](https://modrinth.com/project/more-delight) `26.05.20a-1.21-neoforge`
-- [Motion Capture](https://modrinth.com/project/motion-capture) `1.3.8`
+- [Motion Capture](https://modrinth.com/project/motion-capture) `1.4-alpha-10-neoforge-1.21.1`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
 - [Multiplayer Bosses](https://modrinth.com/project/multiplayerbosses) `1.0.0`
 - [My Nether's Delight](https://modrinth.com/project/my-nethers-delight) `1.10.4.1`
@@ -123,12 +127,13 @@
 - [Packed Packs](https://modrinth.com/project/packed-packs) `2.5.0+1.21.1`
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+1.21.1-neoforge`
 - [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.2`
-- [Penchant](https://modrinth.com/project/penchant) `0.3.7+connector+mc1.21.1`
-- Profet's Timber `Timber 2.4.0 (NeoForge, 1.21.1)` (curseforge)
-- Profet's Veinminer `Veinminer 2.3.13 (NeoForge, 1.21.1)` (curseforge)
+- [Patchouli](https://modrinth.com/project/patchouli) `1.21.1-93-neoforge`
+- [Penchant](https://modrinth.com/project/penchant) `0.3.13+connector+mc1.21.1`
+- [Profet's Timber](https://www.curseforge.com/projects/1709833) `Profet's Timber 2.4.36 (NeoForge, 1.21.1)`
+- [Profet's Veinminer](https://www.curseforge.com/projects/1709829) `Veinminer 2.3.13 (NeoForge, 1.21.1)`
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [rainbow's foliage: polytone](https://modrinth.com/project/rainbows-foliage) `2.2`
-- Realistic Waves `Whitecap 2.4.2 (NeoForge 1.21.1)` (curseforge)
+- [Realistic Waves](https://www.curseforge.com/projects/1616111) `Whitecap 2.4.2 (NeoForge 1.21.1)`
 - [ReArm: Combat Overhaul](https://modrinth.com/project/rearm) `2.5.11+1.21.1`
 - [Redirected](https://modrinth.com/project/redirected) `2.0.0+1.21.1-neoforge`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.9+neoforge`
@@ -148,21 +153,21 @@
 - [Simple Grass Flowers](https://modrinth.com/project/simple-grass-flowers) `2.0.0`
 - [Simple Lower Grass Sides](https://modrinth.com/project/simple-lower-grass-sides) `1.3.0`
 - [Simple Smithing Overhaul](https://modrinth.com/project/simple-smithing-overhaul) `2.10.9+1.21.1`
-- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.27`
 - [SimpleMimics](https://modrinth.com/project/simplemimics) `1.5.1`
 - [Simply Bows](https://modrinth.com/project/simply-bows) `0.1.4`
 - [Simply Swords](https://modrinth.com/project/simply-swords) `1.70.2-1.21.1`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.17+1.21.1`
-- Sky Lands: Reimagined `v0.9.6 - [NeoForge 1.21.1]` (curseforge)
+- [Sky Lands: Reimagined](https://www.curseforge.com/projects/1735016) `v0.9.6 - [NeoForge 1.21.1]`
 - [Small Ships](https://modrinth.com/project/small-ships) `2.0.2-neoforge-1.21.1`
 - [Small Ships Heraldry](https://modrinth.com/project/small-ships-heraldry) `0.4.1+mc.1.21.1-neoforge`
 - [Small Ships: Lava Sailing](https://modrinth.com/project/small-ships-lava-sailing) `1.0.0+1.21.1`
-- Snappy Blocks `Snappy Blocks 0.0.69 (NeoForge, 1.21, 1.21.1)` (curseforge)
+- [Snappy Blocks](https://www.curseforge.com/projects/1779874) `Snappy Blocks 0.0.89 (NeoForge, 1.21.1)`
 - [Sniffer Overhaul](https://modrinth.com/project/sniffer-overhaul) `1.2.5`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.15-neoforge`
 - [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.7+neoforge`
 - [Sooty Chimneys](https://modrinth.com/project/sooty-chimneys) `1.3.5`
-- [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
+- [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.5`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
 - [Spell Engine](https://modrinth.com/project/spell-engine) `1.10.9+1.21.1-neoforge`
 - [Spell Power Attributes](https://modrinth.com/project/spell-power) `1.6.0+1.21.1-neoforge`
@@ -183,14 +188,14 @@
 - [Talking Heads](https://modrinth.com/project/talkingheads) `1.1.4+1.21.1+neoforge`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
 - [Terralith](https://modrinth.com/project/terralith) `2.6.2`
-- Thaumaturge `thaumaturge-1.21.1-NeoForge-1.1.1.jar` (curseforge)
+- [Thaumaturge](https://www.curseforge.com/projects/1628024) `thaumaturge-1.21.1-NeoForge-1.1.1.jar`
 - [The Beyond](https://modrinth.com/project/the-beyond) `1.0.2`
 - [Thief](https://modrinth.com/project/thief) `1.2.7`
-- Toggle Better Combat `togglebettercombat-neoforge-1.0.0+1.21.1.jar` (curseforge)
+- [Toggle Better Combat](https://www.curseforge.com/projects/1750743) `togglebettercombat-neoforge-1.0.0+1.21.1.jar`
 - [Toil and Trouble](https://modrinth.com/project/toil-and-trouble) `1.6.3+1.21.1-neoforge`
 - [TooManyRecipeViewers](https://modrinth.com/project/tmrv) `0.9.0+mc.21.1`
 - [Towns and Towers](https://modrinth.com/project/towns-and-towers) `1.13.11`
-- Traveler's Lantern `Traveler's Lantern 0.4.3 (NeoForge, 1.21.1)` (curseforge)
+- [Traveler's Lantern](https://www.curseforge.com/projects/1717907) `Traveler's Lantern 0.4.22 (NeoForge, 1.21.1)`
 - [Traveler's Titles](https://modrinth.com/project/travelers-titles) `1.21.1-NeoForge-5.1.3`
 - [Tweaks Delight](https://modrinth.com/project/tweaks-delight) `26.06.18-1.21-neoforge`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`

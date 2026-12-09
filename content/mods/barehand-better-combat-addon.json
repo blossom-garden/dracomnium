@@ -1,0 +1,22 @@
+{
+  "name": "Barehand better combat addon",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1584103",
+      "slug": "barehand-better-combat-addon",
+      "versionId": "10062644",
+      "versionNumber": "Barehand Better Combat 1.3.6 — NeoForge 1.21.1",
+      "filename": "barehandbc-1.3.6.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10062/644/barehandbc-1.3.6.jar",
+      "sha1": "7b12760c8be439796379ac4655c9376a78e63900",
+      "fileSize": 294755
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

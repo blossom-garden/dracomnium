@@ -2,7 +2,7 @@
   "files": [
     {
       "path": "content/mods/amendments.json",
-      "sha1": "dc6df3bf4a66c46ce4781b9d514494f831ee27e6"
+      "sha1": "ae08be312745c4e77976295b8aa15da4365a6d72"
     },
     {
       "path": "content/mods/another-furniture.json",
@@ -33,6 +33,10 @@
       "sha1": "e1598f77c3d05dcbc7715630b161a25c769813e4"
     },
     {
+      "path": "content/mods/barehand-better-combat-addon.json",
+      "sha1": "e8b76e8ba15c4ed9cd697d18bb342c8d93eacd91"
+    },
+    {
       "path": "content/mods/better-combat-particle.json",
       "sha1": "187d23532e0df448add0859452b7f52f26863506"
     },
@@ -42,7 +46,7 @@
     },
     {
       "path": "content/mods/better-combat.json",
-      "sha1": "2a5aa7b62e42021b8d4737fc05a8602bab7e712f"
+      "sha1": "8a987d7a01729c9dd0b28a415e68873b83e3a629"
     },
     {
       "path": "content/mods/better-compatibility-checker.json",
@@ -59,10 +63,6 @@
     {
       "path": "content/mods/bookshelf-lib.json",
       "sha1": "c6e5cddf87597884cd0023efc7d6c18c34ce7822"
-    },
-    {
-      "path": "content/mods/bossesrise.json",
-      "sha1": "6f0971887fff9916cb1befa97a66d49f7f1e7150"
     },
     {
       "path": "content/mods/brewin-and-chewin.json",
@@ -142,7 +142,7 @@
     },
     {
       "path": "content/mods/diegesis-api.json",
-      "sha1": "35e5f60f7ac8f40a6befdeb9683c65bd9137b5aa"
+      "sha1": "b0949e4302d1bf96c46eb26cf0c07182207a8e3a"
     },
     {
       "path": "content/mods/distant-horizons-seedgen.json",
@@ -257,12 +257,8 @@
       "sha1": "8c07649de69b44bd6ea508e57c7cf125ffae705e"
     },
     {
-      "path": "content/mods/geckolib-2.json",
-      "sha1": "5f0c11f2cc1f6efae6680587b7328d8ddb68459c"
-    },
-    {
       "path": "content/mods/geckolib.json",
-      "sha1": "912629b2351e9fed0e855bbd197d26a85986348d"
+      "sha1": "8d4ad42f21f2aabaf9b8a109bcd06c2b3fce5ec0"
     },
     {
       "path": "content/mods/glitchcore.json",
@@ -271,6 +267,18 @@
     {
       "path": "content/mods/gouldens-vanilla-backpack.json",
       "sha1": "3a36bc82a2f1fa813e6d430d066726d54cc1296a"
+    },
+    {
+      "path": "content/mods/hands-on-fishing.json",
+      "sha1": "90cb17597a84fa44a77b7e61f072c3ebba17f941"
+    },
+    {
+      "path": "content/mods/hands-on-penchant-reforged.json",
+      "sha1": "2b4c6709e6f3c9c6679d891aa0034832815376dd"
+    },
+    {
+      "path": "content/mods/hands-on-thaumaturge.json",
+      "sha1": "23dc58fbde538a0681ae99f9883913d9e36cc807"
     },
     {
       "path": "content/mods/handson-delight.json",
@@ -282,11 +290,11 @@
     },
     {
       "path": "content/mods/harvest-sweep.json",
-      "sha1": "f0428d8f1ed9b39c0daff64b6d11acc2142342e7"
+      "sha1": "745f6151935ab1b00b7fba3ed4f0a106018cbdaf"
     },
     {
       "path": "content/mods/having-a-blast.json",
-      "sha1": "0981ce09ec0d70cdb1b12b65870832e206e2f547"
+      "sha1": "3e4bb60c54851f64a1005ee7923d37dc10127d57"
     },
     {
       "path": "content/mods/healing-campfire.json",
@@ -322,7 +330,7 @@
     },
     {
       "path": "content/mods/jade.json",
-      "sha1": "cd4554f00af9850e66abfad7e713f27b807c7dea"
+      "sha1": "b1ab5aaa8bca7390d5676ae7090d0ac124dbe2fb"
     },
     {
       "path": "content/mods/jinxedlib.json",
@@ -434,7 +442,7 @@
     },
     {
       "path": "content/mods/minecraft-comes-alive-reborn.json",
-      "sha1": "9bab5d3ffc7f8675429666c04e14f17324c2665f"
+      "sha1": "27da3b37b61bfff978748a32dc2f97b4eb84062e"
     },
     {
       "path": "content/mods/modernfix.json",
@@ -462,7 +470,7 @@
     },
     {
       "path": "content/mods/motion-capture.json",
-      "sha1": "bf2bd8974ed555432bc1ca3766fedb41c7363a97"
+      "sha1": "d0dab4a6ec999685d955dd49c875ba3dd07f42d1"
     },
     {
       "path": "content/mods/mouse-tweaks.json",
@@ -529,8 +537,12 @@
       "sha1": "fceb89498c822254f4a1eaf13824c207b10b8552"
     },
     {
+      "path": "content/mods/patchouli.json",
+      "sha1": "e285b184b2c74a4e86edf1ae6ae4c85f382ca9e3"
+    },
+    {
       "path": "content/mods/penchant.json",
-      "sha1": "17b14081e4ff4d591911de0cf686a19e95aa7984"
+      "sha1": "b12c1eeadc10b5b4c7ef14676a33ad3237470161"
     },
     {
       "path": "content/mods/perspective-api.json",
@@ -554,7 +566,7 @@
     },
     {
       "path": "content/mods/profets-timber.json",
-      "sha1": "1a38340f6c6fa790d3b81a8fbad245b52653358f"
+      "sha1": "0a3791219184eea055c25629d567961e1139fcd8"
     },
     {
       "path": "content/mods/profets-veinminer.json",
@@ -646,7 +658,7 @@
     },
     {
       "path": "content/mods/simple-voice-chat.json",
-      "sha1": "87ea41704ef6f6a1ee62d9784ba38e9830898206"
+      "sha1": "a5d91e29835af02bd86e0096d4ef9b45d40a936f"
     },
     {
       "path": "content/mods/simplemimics.json",
@@ -682,7 +694,7 @@
     },
     {
       "path": "content/mods/snappy-blocks.json",
-      "sha1": "b74a8980b2dc17d1985b83607d17ab87f5bc8513"
+      "sha1": "e8ff0c624d94b8579673969c26a5b933c679f12d"
     },
     {
       "path": "content/mods/sniffer-overhaul.json",
@@ -702,7 +714,7 @@
     },
     {
       "path": "content/mods/sound-physics-remastered.json",
-      "sha1": "9b4d828ba9d06350c07e49fa8cf18963ffff928a"
+      "sha1": "bf3464341e93d6286f264f3cc58217b7284a6d16"
     },
     {
       "path": "content/mods/spawn-mod.json",
@@ -786,7 +798,7 @@
     },
     {
       "path": "content/mods/thaumaturge.json",
-      "sha1": "4fd340638da01585e86ae8b6169431745fa91459"
+      "sha1": "c955d9bb6c3581dc5703749713cdc5fb3d7f2200"
     },
     {
       "path": "content/mods/the-beyond.json",
@@ -814,7 +826,7 @@
     },
     {
       "path": "content/mods/travelers-lantern.json",
-      "sha1": "7ac522d05beae7f7fa533db06bef232f57c684d2"
+      "sha1": "d193e2324124f5c1db62002ba88f11df4cf64bfc"
     },
     {
       "path": "content/mods/travelers-titles.json",

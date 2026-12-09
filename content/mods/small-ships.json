@@ -1,0 +1,27 @@
+{
+  "name": "Small Ships",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "rGWEHQrP",
+      "slug": "small-ships",
+      "versionId": "2iLK0Wz6",
+      "versionNumber": "2.0.2-neoforge-1.21.1",
+      "filename": "smallships-neoforge-1.21.1-2.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/rGWEHQrP/versions/2iLK0Wz6/smallships-neoforge-1.21.1-2.0.2.jar",
+      "sha1": "4d5235f78d94a0feddb58d27546350ca3c999f1e",
+      "sha512": "3ca7ec4a9f6800a5e9f90cb273e8495c5919c2d9a0707160a1d4391fa11c5525e3f76038f877023929d3e3104b3df79e8afc1138de0f7df64530649cb3b76d20",
+      "fileSize": 2815793
+    }
+  },
+  "dependents": [
+    "HDc7v9w9",
+    "afDsd5tj",
+    "td04rNhz"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

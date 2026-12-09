@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1735016",
       "slug": "skylands-reimagined",
-      "versionId": "9736687",
-      "versionNumber": "v0.9.5.1 - [NeoForge 1.21.1]",
-      "filename": "SkyLands-Reimagined-NeoForge-1.21.1-v0.9.5.1.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9736/687/SkyLands-Reimagined-NeoForge-1.21.1-v0.9.5.1.jar",
-      "sha1": "5d5a5402499b784195daf2f5eb4eeaeb32de9061",
-      "fileSize": 25567733
+      "versionId": "10146519",
+      "versionNumber": "v0.9.6 - [NeoForge 1.21.1]",
+      "filename": "SkyLands-Reimagined-NeoForge-1.21.1-v0.9.6.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10146/519/SkyLands-Reimagined-NeoForge-1.21.1-v0.9.6.jar",
+      "sha1": "5b5cc81e582ca5e62c9766620ada3585bd8c6443",
+      "fileSize": 25866235
     }
   },
   "dependents": [],

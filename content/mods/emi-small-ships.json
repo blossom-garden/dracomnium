@@ -1,0 +1,23 @@
+{
+  "name": "EMI: Small Ships",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "afDsd5tj",
+      "slug": "emi-small-ships",
+      "versionId": "me3wN82S",
+      "versionNumber": "1.0.0+1.21.1",
+      "filename": "smallships_emi-neoforge-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/afDsd5tj/versions/me3wN82S/smallships_emi-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "7bb6e8ed6a8db66af5ac929138566346c93df89b",
+      "sha512": "5bd6764e0d4d5520667382783543ad46a090f04ffd2250b9ef14612f5d81fcd14d8fae2316c665046dac901836c905cce0d33bc860cea2c1df2259cf5b3ab299",
+      "fileSize": 35000
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Collective",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "e0M1UDsY",
+      "slug": "collective",
+      "versionId": "t26GG34k",
+      "versionNumber": "1.21.1-8.90-fabric+forge+neo",
+      "filename": "collective-1.21.1-8.90.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/e0M1UDsY/versions/t26GG34k/collective-1.21.1-8.90.jar",
+      "sha1": "8131e1a199dc1c18c4ab5a2120c17a7eb3cc0c6c",
+      "sha512": "2f4da71f0c113a94e93078b7ea54f92a12c83fcbeb814b34a79e6c00cd89d944735ded21b6da88ee2f3efd85c915b3bd96f8e95edabae496fedc8eddd12a780b",
+      "fileSize": 1659933
+    }
+  },
+  "dependents": [
+    "kOuPUitF"
+  ],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

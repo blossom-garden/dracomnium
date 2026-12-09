@@ -1,0 +1,25 @@
+{
+  "name": "MCA Reborn",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1W98a849",
+      "slug": "minecraft-comes-alive-reborn",
+      "versionId": "S2Ln2tIn",
+      "versionNumber": "7.7.36+1.21.1",
+      "filename": "mca-neoforge-7.7.36-beta.3+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1W98a849/versions/S2Ln2tIn/mca-neoforge-7.7.36-beta.3%2B1.21.1.jar",
+      "sha1": "837241e4da732733c307b7385e14d9ec8e93182f",
+      "sha512": "d001d10a3c0481cfe25fb22b89b11608bf3cf1290139edd119f3f9bf8d544c369a5a0ea57293eeac3e1390b97f8ece6d2c85f84b753f54db33c4218545356a01",
+      "fileSize": 12141510
+    }
+  },
+  "dependents": [
+    "tHmppiXj"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

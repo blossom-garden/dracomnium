@@ -1,0 +1,23 @@
+{
+  "name": "Small Ships Heraldry",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "HDc7v9w9",
+      "slug": "small-ships-heraldry",
+      "versionId": "D0xVwbQZ",
+      "versionNumber": "0.4.1+mc.1.21.1-neoforge",
+      "filename": "smallshipsheraldry-0.4.1+mc.1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/HDc7v9w9/versions/D0xVwbQZ/smallshipsheraldry-0.4.1%2Bmc.1.21.1-neoforge.jar",
+      "sha1": "a7a0c65c16c24054ba152757465790063b2bb08a",
+      "sha512": "7ee7e5e9e76f497eca4e0ef5d0a9813238d55598e8d237072c0a15210ac035888f9319d8bf76fa5ca8d242e60840a2b3d746763ca9766de1d004d2da91306fb2",
+      "fileSize": 407841
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

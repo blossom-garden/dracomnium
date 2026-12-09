@@ -1,0 +1,23 @@
+{
+  "name": "Simply Bows",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "lkqOlxmM",
+      "slug": "simply-bows",
+      "versionId": "nvw0Xq1g",
+      "versionNumber": "0.1.4",
+      "filename": "SimplyBows-neoforge-0.1.4-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/lkqOlxmM/versions/nvw0Xq1g/SimplyBows-neoforge-0.1.4-1.21.1.jar",
+      "sha1": "297383feba3332d0255028af86d12f0f96239a1a",
+      "sha512": "6c15c0e7bcf0fbd2eb50bc67f1a0ea669829c5c30992f6cff1c52e7e6f2b6756dc68d42aa09002ea21257966a758c86243cb546dc986574b3d51423f7e765bae",
+      "fileSize": 4058689
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

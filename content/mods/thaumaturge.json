@@ -1,0 +1,22 @@
+{
+  "name": "Thaumaturge",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "curseforge",
+  "sources": {
+    "curseforge": {
+      "id": "1628024",
+      "slug": "thaumaturge",
+      "versionId": "9815157",
+      "versionNumber": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "filename": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9815/157/thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "sha1": "4709549ec4f0dc3b185095a8f4f7d30bd8108675",
+      "fileSize": 34016795
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

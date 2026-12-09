@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1709829",
       "slug": "profets-veinminer",
-      "versionId": "9965045",
-      "versionNumber": "Veinminer 2.2.2 (NeoForge, 1.21.1)",
-      "filename": "veinminer-2.2.2-1.21.1-neoforge.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9965/45/veinminer-2.2.2-1.21.1-neoforge.jar",
-      "sha1": "0fa547b16528ae303033f5384ff3723cd73325c3",
-      "fileSize": 676518
+      "versionId": "10068860",
+      "versionNumber": "Veinminer 2.3.13 (NeoForge, 1.21.1)",
+      "filename": "veinminer-2.3.13-1.21.1-neoforge.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/10068/860/veinminer-2.3.13-1.21.1-neoforge.jar",
+      "sha1": "2ecfb7cfbe627ef9ad63607862b33e2ea0a5e8c6",
+      "fileSize": 761943
     }
   },
   "dependents": [],

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "hhnR8xqU",
       "slug": "redirected",
-      "versionId": "B9DLRbbX",
-      "versionNumber": "neoforge-1.21.1-1.0.0",
-      "filename": "redirected-neoforge-1.0.0-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/hhnR8xqU/versions/B9DLRbbX/redirected-neoforge-1.0.0-1.21.1.jar",
-      "sha1": "2704eeefedf52edc30d68c84e2ee0ccf4eea6da0",
-      "sha512": "029439eed72acb8501f06fd934da24a4a71290500bf2754cd1d497ed9fff380b0aff7f78b076a6a44fbaae31fa2313101ea622a83c3fafba748db70c8de7a530",
-      "fileSize": 217587
+      "versionId": "KIbZmC3Q",
+      "versionNumber": "2.0.0+1.21.1-neoforge",
+      "filename": "redirected-2.0.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/hhnR8xqU/versions/KIbZmC3Q/redirected-2.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "0608eb02019e810636c99b133a3b7f55b59f992b",
+      "sha512": "05c4df1e915f1e0e4e9ed26677c4e9755a7e7c990477004ebebe452c322d85e32f016b803e0e92f70988ce53c927c4784cb341f1a2b4aa7b1da3b0377d28df13",
+      "fileSize": 153880
     }
   },
   "dependents": [],

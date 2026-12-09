@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "4BeAEBIb",
       "slug": "chunksmith",
-      "versionId": "Po0AayNO",
-      "versionNumber": "4.9.0+1.21.1-neoforge",
-      "filename": "chunksmith-4.9.0+1.21.1-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/4BeAEBIb/versions/Po0AayNO/chunksmith-4.9.0%2B1.21.1-neoforge.jar",
-      "sha1": "60462868d8789d647a0f378e2260df90ec935823",
-      "sha512": "3b035d56b28101db83586126d32a2cc7fe8c5b405b491c8558404868779824e9d3bb1487ed1d8db87177f100e20f879564869a6bbed0ce148630cd83ddc5fcaa",
-      "fileSize": 722517
+      "versionId": "B2kkvaOb",
+      "versionNumber": "5.0.0+1.21.1-neoforge",
+      "filename": "chunksmith-5.0.0+1.21.1-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/4BeAEBIb/versions/B2kkvaOb/chunksmith-5.0.0%2B1.21.1-neoforge.jar",
+      "sha1": "0eb90e24af5767d0ed75d0a18775d254a26ef11b",
+      "sha512": "fc3ca33be459226b00d72caecdda963e8aea78ad48952887f3f45277ff407328562cbd636a7f56d24259a9508a439e3cc536970923cf02c67d39c362275151bd",
+      "fileSize": 777195
     }
   },
   "dependents": [],

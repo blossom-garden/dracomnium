@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "TaSmHw8V",
       "slug": "immersive-melodies",
-      "versionId": "otut4rwX",
-      "versionNumber": "0.8.5+1.21.1",
-      "filename": "immersive_melodies-neoforge-0.8.5+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/TaSmHw8V/versions/otut4rwX/immersive_melodies-neoforge-0.8.5%2B1.21.1.jar",
-      "sha1": "dfd9542e45b88bdeec1e54a47f38032d822434d0",
-      "sha512": "8ebee2679d303ba08226deaad66f4d2a8e4020e3e24b0e449ff2dcc70cdb2cdc399508c44ce14b1ee6b00da043d03d5b9899a582914f18b0ce8b347071dbb3ef",
-      "fileSize": 5572863
+      "versionId": "crGElCJr",
+      "versionNumber": "0.8.6+1.21.1",
+      "filename": "immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
+      "sha1": "96d18828fa90ee94d7befcd688d496dc3662896f",
+      "sha512": "7497113797065fd733bc07e29e485188d2a44f7ae7a14bbee46619d9089e70533607b02ce96469dffbbbbc6e062b078614ecaba31fa8371c2d160fb0ded38925",
+      "fileSize": 5573555
     }
   },
   "dependents": [],

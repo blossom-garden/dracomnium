@@ -1,0 +1,23 @@
+{
+  "name": "ExposureCamcorder",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pHUvuKVb",
+      "slug": "exposurecamcorder",
+      "versionId": "HEMm3oeQ",
+      "versionNumber": "0.1.0",
+      "filename": "exposure_camcorder-neoforge-0.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pHUvuKVb/versions/HEMm3oeQ/exposure_camcorder-neoforge-0.1.0.jar",
+      "sha1": "0daeb4aa4e9936035164281ad7add08de4a39a7a",
+      "sha512": "e5d9109095b9c9e43f8440eefaeb72c3e2c96356a56e64d678214efe0c3d0f2828f97d38d728dc7c097c7b58210af15c859e19904a0e8329de8b1dea2e31faf1",
+      "fileSize": 322049
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

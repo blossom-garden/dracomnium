@@ -1,0 +1,23 @@
+{
+  "name": "Small Ships: Lava Sailing",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "td04rNhz",
+      "slug": "small-ships-lava-sailing",
+      "versionId": "TmkmKPGd",
+      "versionNumber": "1.0.0+1.21.1",
+      "filename": "smallships_lava_sailing-neoforge-1.21.1-1.0.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/td04rNhz/versions/TmkmKPGd/smallships_lava_sailing-neoforge-1.21.1-1.0.0.jar",
+      "sha1": "097d910522d15270970c6ee552c7c12ba0771ee3",
+      "sha512": "c819b732a7aae6f8155de6c732411148b1a579aa17ea0bfe3f4a269d2ef909eb25c37386383047d14244c4b7f8c69d729275b65acb9da6a3b266d1263252a533",
+      "fileSize": 365051
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

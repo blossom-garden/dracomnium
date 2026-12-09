@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "vXV0SE04",
       "slug": "handson-vanilla",
-      "versionId": "yVJfbss9",
-      "versionNumber": "1.2.7+1.21.1-neoforge",
-      "filename": "handson_vanilla-neoforge-1.21.1-1.2.7.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/vXV0SE04/versions/yVJfbss9/handson_vanilla-neoforge-1.21.1-1.2.7.jar",
-      "sha1": "9e756d224ad08c71861e89d5e2b1cbe1c1305ce6",
-      "sha512": "584b03c29008e51ec68e34e8e2498f84c024397e3fef74c3063e78b7a494551164dd4283c45d3ce4da93a1ec74a82aa3d7ca8bb176122c60dead887b663eba73",
-      "fileSize": 669923
+      "versionId": "2HFE4ZnB",
+      "versionNumber": "1.2.8+1.21.1-neoforge",
+      "filename": "handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vXV0SE04/versions/2HFE4ZnB/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+      "sha1": "6532cd1f5f9de585e17565a694aa53ec1782ba4b",
+      "sha512": "4c6a9d07cb8a97c0024d7d352ee171c08aa8a2ac19f365079fec546960196c27894b7aa738ce9acf1c14895ee18870c9dbdd8180345c1b18f58ce637f6ea7ff5",
+      "fileSize": 676336
     }
   },
   "dependents": [],

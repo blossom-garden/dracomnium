@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "l2IanFwi",
       "slug": "simple-corpse",
-      "versionId": "SvVoXyMO",
-      "versionNumber": "1.9.1",
-      "filename": "simplecorpse-1.21.1-1.9.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/l2IanFwi/versions/SvVoXyMO/simplecorpse-1.21.1-1.9.1.jar",
-      "sha1": "d0a819f2934dd8ad5d7f0637054cccbe539d1d97",
-      "sha512": "68d49418a61bb15a2d4566ea6314261098ffd7802806ea1fa076bc2c50e756613a9a4592ec7706953d750fa9bed329deed7a30d336349d46eb4f475d04c294ab",
-      "fileSize": 414142
+      "versionId": "Dw0ECnLc",
+      "versionNumber": "1.10.0",
+      "filename": "simplecorpse-1.21.1-1.10.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/l2IanFwi/versions/Dw0ECnLc/simplecorpse-1.21.1-1.10.0.jar",
+      "sha1": "4ab4a48d971282049cbb6ec308c0457747e997a5",
+      "sha512": "479334e7f31ad1e548b18a206ecd5df64386e6682f5100d2707f246900c614b5c2ea4a83751c4a71a4558c0401a740f7758314b3332c156f7244aafb9d1924af",
+      "fileSize": 428982
     }
   },
   "dependents": [],

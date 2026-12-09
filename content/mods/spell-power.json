@@ -18,8 +18,7 @@
     }
   },
   "dependents": [
-    "XvoWJaA2",
-    "sNJAIjUm"
+    "XvoWJaA2"
   ],
   "clientSide": "required",
   "serverSide": "required"

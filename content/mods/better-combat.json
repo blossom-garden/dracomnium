@@ -21,8 +21,10 @@
     "1750743",
     "Nc3f2m7t",
     "Smytm33T",
-    "ZMyutZkx",
     "gMJRhvAt"
+  ],
+  "optionalDependents": [
+    "bK3Ubu9p"
   ],
   "clientSide": "required",
   "serverSide": "required"

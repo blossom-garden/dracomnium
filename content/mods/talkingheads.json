@@ -1,0 +1,23 @@
+{
+  "name": "Talking Heads",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "Os35nfkh",
+      "slug": "talkingheads",
+      "versionId": "oneqXTGJ",
+      "versionNumber": "1.1.4+1.21.1+neoforge",
+      "filename": "talking-heads-1.1.4+1.21.1+neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/Os35nfkh/versions/oneqXTGJ/talking-heads-1.1.4%2B1.21.1%2Bneoforge.jar",
+      "sha1": "3461d18f3d73878e1bcb44dd8a3b5e45ec1cff07",
+      "sha512": "5a52697ebeecb9a6ca28b09ce626f35965bcb005122346b03249c15b35172aa4fe85a91032e9a54c3597f051e858cc11d74fb932e27d539da3deb26290ed3b84",
+      "fileSize": 281941
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}

@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "akw8BJFr",
       "slug": "handson-delight",
-      "versionId": "afaHvoyQ",
-      "versionNumber": "1.8.0+1.21.1-neoforge",
-      "filename": "handson_delight-neoforge-1.21.1-1.8.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/akw8BJFr/versions/afaHvoyQ/handson_delight-neoforge-1.21.1-1.8.0.jar",
-      "sha1": "572a383cfba66e2d074e7647c3c8aa7daf8e9aa8",
-      "sha512": "94408e7694f5abb7ba43bfc73ce367ff128e4af3bc0da8bacaa8655116b9680d0ab269c6fd043360c17670aba94eec22cdd53c922f0515b47c0d37787dbd509d",
-      "fileSize": 2105685
+      "versionId": "c4xEMHT4",
+      "versionNumber": "1.9.0+1.21.1-neoforge",
+      "filename": "handson_delight-neoforge-1.21.1-1.9.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/akw8BJFr/versions/c4xEMHT4/handson_delight-neoforge-1.21.1-1.9.0.jar",
+      "sha1": "3555e851f2d06494ad8ab37c732c094fdbb4fbf3",
+      "sha512": "3f6f3f4481c893e8775d737e5eddccb5e91295078fa71985cf091ae24bde22e182a724904bff259f89ca917164f64f6e4fdf40ab75834d487b8d0d062c5872fc",
+      "fileSize": 2156444
     }
   },
   "dependents": [],

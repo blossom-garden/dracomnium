@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "ba5MV2CF",
       "slug": "mc2-interactive-foliage",
-      "versionId": "oKmXJIL5",
-      "versionNumber": "2.2.1-neoforge+1.21.1",
-      "filename": "mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/ba5MV2CF/versions/oKmXJIL5/mc2_interactivefoliage-2.2.1-neoforge%2B1.21.1.jar",
-      "sha1": "1e70903ffe380bf864a9811a5e4d4acd76994759",
-      "sha512": "020d877d0e266fc360ff0e0c2b9f3b471ca1a74acc11da34bc5707fe6d3eebd74048bf725314d204f71adc639e134b0b3f0ce9dfef9724fcb1c51f2f3e80ca82",
-      "fileSize": 381069
+      "versionId": "t2Ou9hM1",
+      "versionNumber": "2.3.0-neoforge+1.21.1",
+      "filename": "mc2_interactivefoliage-2.3.0-neoforge+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ba5MV2CF/versions/t2Ou9hM1/mc2_interactivefoliage-2.3.0-neoforge%2B1.21.1.jar",
+      "sha1": "5a84316dd0d030fd34239b5f764cd5ca2aa1dfe3",
+      "sha512": "0207653ea5ee700eb91812bfc7f7508a927e6a062644929a14275a09961fbd7f97d3981de21ba372fdb57429c358cfa8eab7d9e4edbc53ddd57e24765edb8286",
+      "fileSize": 432782
     }
   },
   "dependents": [],

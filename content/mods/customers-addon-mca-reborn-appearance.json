@@ -1,0 +1,23 @@
+{
+  "name": "Customers Addon - MCA Reborn Appearance",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "oQx585zT",
+      "slug": "customers-addon-mca-reborn-appearance",
+      "versionId": "mst5UYv9",
+      "versionNumber": "1.0.2",
+      "filename": "customers_mcareborn_appearance-neoforge-1.21.1-1.0.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/oQx585zT/versions/mst5UYv9/customers_mcareborn_appearance-neoforge-1.21.1-1.0.2.jar",
+      "sha1": "91b023c4ab8b8c8a1478351743cf64de3c472073",
+      "sha512": "fee83cb3474bd88e9ec546aa3510a8975d84d119d0ffafd35be37f6a9b42a1623526c687167b9347f10708a0b6666044323d6461ae9eb3d9b698cd32e2198209",
+      "fileSize": 27625
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

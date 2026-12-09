@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "tYolxBPN",
       "slug": "overgrowns-origins",
-      "versionId": "MZZaxgv3",
-      "versionNumber": "1.53.0",
-      "filename": "origins-1.53.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/tYolxBPN/versions/MZZaxgv3/origins-1.53.0.jar",
-      "sha1": "dd3b0cee4b17b7ca3fcf3d448b1afc11f97cd536",
-      "sha512": "9f1497d935db54834f9afea26a75c4058221bbccecbd0c1ff687d96a4a17acf0dd649ed57e824129e5ff0aa930bea8edb2163b40121177c56e1e20fe437950ff",
-      "fileSize": 706509
+      "versionId": "Nnni5V8w",
+      "versionNumber": "1.55.0",
+      "filename": "origins-1.55.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/tYolxBPN/versions/Nnni5V8w/origins-1.55.0.jar",
+      "sha1": "3e5e90b398353c5eba575fe8c306088021813b78",
+      "sha512": "40b9bf1841ff48f397844fcc9a8570973d1a46c94804a6fa22ecbaa5413a65cb1e3b8f02e5f811b87c1eb3567bdd11cd6982c77c0765156075c2fd002a6feebb",
+      "fileSize": 776607
     }
   },
   "dependents": [],

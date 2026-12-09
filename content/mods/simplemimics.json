@@ -1,0 +1,23 @@
+{
+  "name": "SimpleMimics",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "WgXZLEs9",
+      "slug": "simplemimics",
+      "versionId": "mxoIx0Ch",
+      "versionNumber": "1.5.1",
+      "filename": "simplemimics-neoforge-1.21.1-1.5.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/WgXZLEs9/versions/mxoIx0Ch/simplemimics-neoforge-1.21.1-1.5.1.jar",
+      "sha1": "854945daa9d8f69c29904c7cb6a8bae631c1f2f4",
+      "sha512": "a86f6bb0d2219c2f4164c384df78c63e5c62ff3e7adfa8ddd2d5a0407b62225669af860ac4f1b35de19b8b5bff068f0ca30a9b7afa1dbb1286afe6c1f9f75cc2",
+      "fileSize": 93549
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

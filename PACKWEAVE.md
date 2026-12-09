@@ -1,39 +1,28 @@
 # Dracomnium
 
-**Minecraft 1.21.1 · neoforge 21.1.268**, 185 mods (40 dependencies), 17 resource packs
+**Minecraft 1.21.1 · neoforge 21.1.268**, 181 mods (36 dependencies), 17 resource packs
 
 ## Contents
 
 - [3D Held Lanterns and Torches for Punchy!](https://modrinth.com/project/3d-held-lanterns-and-torches-for-punchy) `1.1`
-- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.15-neoforge-1.21`
-- [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
-- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.4`
+- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.16-neoforge-1.21`
+- [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.9-neoforge-1.21`
+- [Amendments](https://modrinth.com/project/amendments) `1.21-2.3.5`
 - [Another Furniture](https://modrinth.com/project/another-furniture) `4.0.3`
-- Antique Atlas `Antique Atlas-1.21.1-8.0.1-NeoForge.jar` (curseforge)
 - [Antique Atlas 4](https://modrinth.com/project/antique-atlas-4) `3.1.2+1.21`
-- [Antique Claims](https://modrinth.com/project/antique-claims) `1.0.0`
 - [AppleSkin](https://modrinth.com/project/appleskin) `3.0.9+mc1.21`
-- [Archers (RPG Series)](https://modrinth.com/project/archers) `3.1.3+1.21.1-neoforge`
-- [Archie's Dinosaurs](https://modrinth.com/project/archies-dinosaurs) `1.0.8`
-- [Armory (RPG Series)](https://modrinth.com/project/armory-rpg-series) `1.5.2+1.21.1-neoforge`
-- [Arsenal (RPG Series)](https://modrinth.com/project/arsenal-rpg-series) `1.5.0+1.21.1-neoforge`
 - [Arts & Crafts](https://modrinth.com/project/artsandcrafts) `1.21.1-V1.6.1`
 - [Arts & Crafts x Nature's Spirit](https://modrinth.com/project/arts-and-crafts-x-natures-spirit) `NF-1.21.1-V1.6.0`
 - [Better Combat](https://modrinth.com/project/better-combat) `2.4.0+1.21.1-neoforge`
 - [Better Combat Particle](https://modrinth.com/project/better-combat-particle) `0.0.2-1.21.1`
 - [Better Combat Toggler](https://modrinth.com/project/better-combat-toggler) `1.2.1`
 - [Better Compatibility Checker](https://modrinth.com/project/better-compatibility-checker) `21.1.8`
-- [Better Mob Combat - Reimagined](https://modrinth.com/project/better-mob-combat-reimagined) `1.1.22`
 - [Better ModList](https://modrinth.com/project/better-modlist) `21.1.5`
-- [BetterF3](https://modrinth.com/project/betterf3) `11.0.3`
 - [Book of Dragons](https://modrinth.com/project/book-of-dragons) `1.4.2-1.21.1`
+- [Bosses'Rise](https://modrinth.com/project/bossesrise) `2.1.2`
 - [Brewin' And Chewin'](https://modrinth.com/project/brewin-and-chewin) `4.5.0+1.21.1-neoforge`
-- [Brick & Mortar](https://modrinth.com/project/brick-and-mortar) `1.3.1-1.21.1-neoforge`
-- [Builder's Delight](https://modrinth.com/project/builders-delight) `1.4`
 - [Burnt](https://modrinth.com/project/burnt-basic) `1.10.5.4`
-- [Chalk](https://modrinth.com/project/chalk-mod) `2.0.4`
-- [Chunksmith](https://modrinth.com/project/chunksmith) `4.9.0+1.21.1-neoforge`
-- [Cocktails Delight](https://modrinth.com/project/cocktails-delight) `1.1.12`
+- [Chunksmith](https://modrinth.com/project/chunksmith) `5.0.0+1.21.1-neoforge`
 - [Comforts](https://modrinth.com/project/comforts) `9.0.5+1.21.1`
 - [Continuity](https://modrinth.com/project/continuity) `3.0.0+1.21.neoforge`
 - Country Roads `Country Roads 1.0.0-beta.10 (NeoForge, 1.21.1)` (curseforge)
@@ -41,9 +30,9 @@
 - Create: Sky `createsky-0.1.2.jar` (curseforge)
 - [Curios API](https://modrinth.com/project/curios) `9.6.1+1.21.1`
 - [Custom Biome Saplings](https://modrinth.com/project/terralith-biome-saplings) `1.1.6+mod`
-- [Customers](https://modrinth.com/project/customers) `2.2.2`
-- [Datapack/Gamerule Menus](https://modrinth.com/project/packrule-menus) `2.2.0+1.21`
-- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.3.3-1.21.1`
+- [Customers](https://modrinth.com/project/customers) `2.2.4`
+- [Customers Addon - MCA Reborn Appearance](https://modrinth.com/project/customers-addon-mca-reborn-appearance) `1.0.2`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.1-1.21.1`
 - [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
 - [Dungeons and Taverns](https://modrinth.com/project/dungeons-and-taverns) `v4.4.4+mod`
 - [Dynamic FPS](https://modrinth.com/project/dynamic-fps) `3.11.4`
@@ -51,18 +40,20 @@
 - [EMF Compat: Exposure](https://modrinth.com/project/emf-compat-exposure) `1.0.1`
 - [EMF Compat: Supplementaries](https://modrinth.com/project/emf-compat-supplementaries) `1.1.2`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
+- [EMI: Small Ships](https://modrinth.com/project/emi-small-ships) `1.0.0+1.21.1`
 - [Enchanted Bookshelves](https://modrinth.com/project/enchanted-bookshelves) `1.0`
-- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
+- [Entity Culling](https://modrinth.com/project/entityculling) `1.12.3`
 - [Envelope](https://modrinth.com/project/envelope) `0.8.2`
 - [Explosive Enhancement: Reforged](https://modrinth.com/project/explosive-enhancement-forge) `1.2.0`
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
 - [Exposure Catalog](https://modrinth.com/project/exposure-catalog) `1.1.2`
 - [Exposure: Polaroid](https://modrinth.com/project/exposure-polaroid) `1.1.6`
+- [ExposureCamcorder](https://modrinth.com/project/exposurecamcorder) `0.1.0`
 - [Fancy World Animations [FWA]](https://modrinth.com/project/fwa) `1.3.10`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [Fast Noise](https://modrinth.com/project/zfastnoise) `1.0.13+1.21.1+neoforge`
 - [FerriteCore](https://modrinth.com/project/ferrite-core) `7.0.3-neoforge`
-- [Field Guide](https://modrinth.com/project/field-guide) `1.27.1+1.21.1-neoforge`
+- [Field Guide](https://modrinth.com/project/field-guide) `1.27.2+1.21.1-neoforge`
 - [Fresh Animations](https://modrinth.com/project/fresh-animations) `1.11.2`
 - [Fresh Animations: Creepers](https://modrinth.com/project/fresh-animations-creepers) `2.2.0`
 - [Fresh Animations: Details](https://modrinth.com/project/fresh-animations-details) `2.4.0`
@@ -73,24 +64,20 @@
 - [Fresh Animations: Quivers](https://modrinth.com/project/fresh-animations-quivers) `2.3.0`
 - [Fresh Animations: Spiders](https://modrinth.com/project/fresh-animations-spiders) `2.3.1`
 - [Goulden's Vanilla Backpack](https://modrinth.com/project/gouldens-vanilla-backpack) `1.1`
-- [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.8.0+1.21.1-neoforge`
-- [Hands-On Let's Do](https://modrinth.com/project/handson-letsdo) `1.3.2+1.21.1-neoforge`
-- [Hands-On Vanilla](https://modrinth.com/project/handson-vanilla) `1.2.7+1.21.1-neoforge`
+- [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.9.0+1.21.1-neoforge`
+- [Hands-On Vanilla](https://modrinth.com/project/handson-vanilla) `1.2.8+1.21.1-neoforge`
 - Harvest Sweep `Harvest Sweep 1.0.1 (NeoForge, 1.21.1)` (curseforge)
 - Having a Blast `Having a Blast 0.2.13 (NeoForge, 1.21.1)` (curseforge)
-- Here be doodles - Draw on your Atlas! `herebedoodles-neoforge-1.1.1-1.21.1-java21.jar` (curseforge)
+- [Healing Campfire](https://modrinth.com/project/healing-campfire) `1.21.1-7.1-fabric+forge+neo`
 - Hot Air Balloons `Hot Air Balloons 0.0.31 (NeoForge, 1.21.1)` (curseforge)
 - [Icy's Better Horses](https://modrinth.com/project/icys-better-horses) `2.1.8`
 - [ImmediatelyFast](https://modrinth.com/project/immediatelyfast) `1.6.15+1.21.1-neoforge`
 - [Immersive Gateways](https://modrinth.com/project/immersive-gateways) `0.0.8+1.21.1`
-- [Immersive Melodies](https://modrinth.com/project/immersive-melodies) `0.8.5+1.21.1`
-- [Immersive Overlays](https://modrinth.com/project/immersive-overlays) `1.8.7+1.21.1-neoforge`
-- [Interactive Foliage](https://modrinth.com/project/mc2-interactive-foliage) `2.2.1-neoforge+1.21.1`
+- [Immersive Melodies](https://modrinth.com/project/immersive-melodies) `0.8.6+1.21.1`
+- [Immersive Overlays](https://modrinth.com/project/immersive-overlays) `1.8.9+1.21.1-neoforge`
+- [Interactive Foliage](https://modrinth.com/project/mc2-interactive-foliage) `2.3.0-neoforge+1.21.1`
 - [Item Descriptions](https://modrinth.com/project/item-descriptions) `2.8.0+1.21.1-neoforge`
 - [Jade 🔍](https://modrinth.com/project/jade) `15.10.6+neoforge`
-- [Jewelry (RPG Series)](https://modrinth.com/project/jewelry) `2.5.1+1.21.1-neoforge`
-- [Ji AFK Cinematic](https://modrinth.com/project/ji-afk-cinematic) `2.4.0-beta.1.1`
-- [Ji Zoom Cinematic](https://modrinth.com/project/ji-zoom-cinematic) `1.0.0`
 - [Kaleidoscope Compat](https://modrinth.com/project/kaleidoscope-compat) `2.9.7-neoforge+mc1.21.1-Patch.2`
 - [Kaleidoscope Cookery](https://modrinth.com/project/kaleidoscope-cookery) `1.7.0-neoforge+mc1.21.1`
 - Kaleidoscope Delight `Kaleidoscope Delight 1.0.0 (NeoForge 1.21.1)` (curseforge)
@@ -101,13 +88,17 @@
 - [Kaleidoscope World Liquor](https://modrinth.com/project/kaleidoscope-world-liquor) `1.2.0-neoforge+1.21.1-fix`
 - [Kaleidoscope_bloodwine](https://modrinth.com/project/kaleidoscope_bloodwine) `1.1.0`
 - [Kaleidoscope：Dimensions wine](https://modrinth.com/project/kaleidoscopedimensions-wine) `1.5.14-mc1.21.1-neoforge`
-- [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.11+1.21.1`
+- [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/lambdynamiclights) `4.8.12+1.21.1`
 - [Leawind's Third Person](https://modrinth.com/project/leawind-third-person) `3.0.3-beta+neoforge-1.21`
+- [Legendary Survival Overhaul](https://modrinth.com/project/legendary-survival-overhaul) `1.21.1-2.4.7.2`
 - [Let Me dress](https://modrinth.com/project/let-me-dress) `1.0.0`
 - [Lithium](https://modrinth.com/project/lithium) `mc1.21.1-0.15.4-neoforge`
 - Living Wind `v1.4.2 - [NeoForge 1.21.1]` (curseforge)
 - [Lootr](https://modrinth.com/project/lootr) `1.21.1-1.11.38.127`
 - [Mannequins](https://modrinth.com/project/mannequins) `3.0.0-rc.1`
+- [MCA 'n' Immersive Melodies Compat](https://modrinth.com/project/mca-n-immersive-melodies-compat) `1.0.0-beta2`
+- [MCA Capitals | A Monarchy Mod for MCA Reborn](https://modrinth.com/project/capitals-a-monarchy-mod-for-mca-reborn) `1.3.5`
+- [MCA Reborn](https://modrinth.com/project/minecraft-comes-alive-reborn) `7.7.36+1.21.1`
 - [McQoy](https://modrinth.com/project/mcqoy) `0.4.1+neo-1.21`
 - [MemGuard](https://modrinth.com/project/memguard) `1.0.4`
 - [MidnightLib](https://modrinth.com/project/midnightlib) `1.10.0+1.21.1-neoforge`
@@ -116,56 +107,60 @@
 - [Monobank](https://modrinth.com/project/monobank) `1.2.0`
 - [More Culling](https://modrinth.com/project/moreculling) `1.0.11`
 - [More Delight (for Farmer's Delight)](https://modrinth.com/project/more-delight) `26.05.20a-1.21-neoforge`
+- [Motion Capture](https://modrinth.com/project/motion-capture) `1.3.8`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
+- [Multiplayer Bosses](https://modrinth.com/project/multiplayerbosses) `1.0.0`
 - [My Nether's Delight](https://modrinth.com/project/my-nethers-delight) `1.10.4.1`
 - [Naturalist](https://modrinth.com/project/naturalist) `2.0.7+1.21.1-neoforge`
 - [Nature's Delight](https://modrinth.com/project/natures-delight) `1.13.2-1.21.1`
 - [Nature's Spirit](https://modrinth.com/project/natures-spirit) `2.3.2-1.21.1`
 - [No Chat Reports](https://modrinth.com/project/no-chat-reports) `NeoForge-1.21.1-v2.9.1`
-- [Not Enough Recipe Book [NERB]](https://modrinth.com/project/notenoughrecipebook) `0.6.2+1.21.1`
+- [Not Enough Recipe Book [NERB]](https://modrinth.com/project/notenoughrecipebook) `0.6.2.1+1.21.1`
 - [Numismatic Overhaul Reforged Again](https://modrinth.com/project/numismatic-overhaul-reforged-again) `2.0.1`
 - [OmniCut: Better Wood, Copper, and Stone Cutter](https://modrinth.com/project/omnicut-better-wood-stone-cutter) `1.121.0+mod`
-- [Overgrown's Apoli](https://modrinth.com/project/opoli) `1.139.0`
-- [Overgrown's Origins](https://modrinth.com/project/overgrowns-origins) `1.53.0`
-- [Packed Packs](https://modrinth.com/project/packed-packs) `2.4.0+1.21.1`
-- [Paladins & Priests (RPG Series)](https://modrinth.com/project/paladins-and-priests) `3.1.3+1.21.1-neoforge`
+- [Overgrown's Apoli](https://modrinth.com/project/opoli) `1.147.0`
+- [Overgrown's Origins](https://modrinth.com/project/overgrowns-origins) `1.55.0`
+- [Packed Packs](https://modrinth.com/project/packed-packs) `2.5.0+1.21.1`
 - [Particle Rain](https://modrinth.com/project/particle-rain) `v4.0.4+1.21.1-neoforge`
-- [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.1`
+- [Particular ✨ Reforged](https://modrinth.com/project/particular-reforged) `1.6.2`
 - [Penchant](https://modrinth.com/project/penchant) `0.3.7+connector+mc1.21.1`
-- [Player Emotes](https://modrinth.com/project/player-emotes) `2.0.3+1.21.1-neoforge`
 - Profet's Timber `Timber 2.4.0 (NeoForge, 1.21.1)` (curseforge)
-- Profet's Veinminer `Veinminer 2.2.2 (NeoForge, 1.21.1)` (curseforge)
+- Profet's Veinminer `Veinminer 2.3.13 (NeoForge, 1.21.1)` (curseforge)
 - [quick pack](https://modrinth.com/project/quick-pack) `neoforge-1.5.2+1.21.1`
 - [rainbow's foliage: polytone](https://modrinth.com/project/rainbows-foliage) `2.2`
 - Realistic Waves `Whitecap 2.4.2 (NeoForge 1.21.1)` (curseforge)
-- [ReArm: Combat Overhaul](https://modrinth.com/project/rearm) `2.5.10+1.21.1`
-- [Redirected](https://modrinth.com/project/redirected) `neoforge-1.21.1-1.0.0`
-- [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
+- [ReArm: Combat Overhaul](https://modrinth.com/project/rearm) `2.5.11+1.21.1`
+- [Redirected](https://modrinth.com/project/redirected) `2.0.0+1.21.1-neoforge`
+- [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.9+neoforge`
 - [Regions Unexplored](https://modrinth.com/project/regions-unexplored) `0.6.3-neoforge-21.1`
-- [Relics (RPG Series)](https://modrinth.com/project/relics-rpg) `1.4.0+1.21.1-neoforge`
-- [Rogues & Warriors (RPG Series)](https://modrinth.com/project/rogues-and-warriors) `3.1.3+1.21.1-neoforge`
-- [RPG Dialogue](https://modrinth.com/project/rpg-dialogue) `1.1.4`
-- [RPG Errands](https://modrinth.com/project/rpg-errands) `1.0.3`
 - [RPG Mob Levelling](https://modrinth.com/project/rpg-mob-levelling) `1.0`
-- [RPG Series Compat](https://modrinth.com/project/rpg-series-compat) `rpgseriescompat-1.21`
-- [RPG Villagers](https://modrinth.com/project/rpg-villagers) `1.3.2`
 - [Runelic](https://modrinth.com/project/runelic) `21.1.5`
 - [Runes](https://modrinth.com/project/runes) `1.3.2+1.21.1-neoforge`
 - [Scholar](https://modrinth.com/project/scholar) `1.2.11`
+- [Scope (Zoom)](https://modrinth.com/project/scope) `3.2.0+1.21.1-neoforge`
 - [Seamless Sleep](https://modrinth.com/project/seamless-sleep) `neoforge-1.21+1.21.1-2.5.3`
+- [Seamless Trading](https://modrinth.com/project/seamlesstrading) `1.3.0`
 - [SeamlessChunks](https://modrinth.com/project/schunks) `0.1.0-beta.7+1.21.1-neoforge`
 - [SeeU](https://modrinth.com/project/seeu) `0.9.6`
+- [Serene Seasons](https://modrinth.com/project/serene-seasons) `10.1.0.9`
 - [ServerCore](https://modrinth.com/project/servercore) `1.5.19+1.21.1`
-- [Simple Corpse](https://modrinth.com/project/simple-corpse) `1.9.1`
+- [Simple Corpse](https://modrinth.com/project/simple-corpse) `1.10.0`
 - [Simple Grass Flowers](https://modrinth.com/project/simple-grass-flowers) `2.0.0`
 - [Simple Lower Grass Sides](https://modrinth.com/project/simple-lower-grass-sides) `1.3.0`
-- [Simple Smithing Overhaul](https://modrinth.com/project/simple-smithing-overhaul) `2.10.8+1.21.1`
+- [Simple Smithing Overhaul](https://modrinth.com/project/simple-smithing-overhaul) `2.10.9+1.21.1`
+- [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.22`
+- [SimpleMimics](https://modrinth.com/project/simplemimics) `1.5.1`
+- [Simply Bows](https://modrinth.com/project/simply-bows) `0.1.4`
+- [Simply Swords](https://modrinth.com/project/simply-swords) `1.70.2-1.21.1`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.17+1.21.1`
-- Sky Lands: Reimagined `v0.9.5.1 - [NeoForge 1.21.1]` (curseforge)
+- Sky Lands: Reimagined `v0.9.6 - [NeoForge 1.21.1]` (curseforge)
+- [Small Ships](https://modrinth.com/project/small-ships) `2.0.2-neoforge-1.21.1`
+- [Small Ships Heraldry](https://modrinth.com/project/small-ships-heraldry) `0.4.1+mc.1.21.1-neoforge`
+- [Small Ships: Lava Sailing](https://modrinth.com/project/small-ships-lava-sailing) `1.0.0+1.21.1`
 - Snappy Blocks `Snappy Blocks 0.0.69 (NeoForge, 1.21, 1.21.1)` (curseforge)
 - [Sniffer Overhaul](https://modrinth.com/project/sniffer-overhaul) `1.2.5`
-- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
-- [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.5+neoforge`
+- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.15-neoforge`
+- [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.7+neoforge`
 - [Sooty Chimneys](https://modrinth.com/project/sooty-chimneys) `1.3.5`
 - [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
 - [Spawn](https://modrinth.com/project/spawn-mod) `4.0.8`
@@ -174,9 +169,9 @@
 - [Spyglass Astronomy](https://modrinth.com/project/spyglass-astronomy) `1.0.13`
 - [Spyglass Astronomy Sync](https://modrinth.com/project/spyglass-astronomy-sync) `1.0.0+1.21.8`
 - [Spyglass Improvements](https://modrinth.com/project/spyglass-improvements) `1.5.7+mc1.21+neoforge`
+- [Stackable Potions](https://modrinth.com/project/stackablepotions) `1.0.0`
 - [Starcatcher](https://modrinth.com/project/starcatcher) `4.4-NEOFORGE-1.21.1`
-- [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `3.2-NEOFORGE-1.21.1`
-- [Stohun's Vanity Collection](https://modrinth.com/project/stohuns-vanity-collection) `1.0.0`
+- [Starcatcher's Delight - Let's Do: Kaleidoscope edition](https://modrinth.com/project/starcatchers-delight) `4.0-NEOFORGE-1.21.1`
 - [Storage Delight](https://modrinth.com/project/storage-delight) `26.09.17-1.21-neoforge`
 - [Streams Reflowing](https://modrinth.com/project/streams-reflowing) `2.17.5`
 - [Structure Layout Optimizer](https://modrinth.com/project/structure-layout-optimizer) `1.0.13+1.21.1-neoforge`
@@ -185,8 +180,11 @@
 - [Supplementaries](https://modrinth.com/project/supplementaries) `1.21.1-4.1.4`
 - [Surveyor Map Framework](https://modrinth.com/project/surveyor) `1.2.4+1.21`
 - [SWAY API](https://modrinth.com/project/sway) `2.4.5-neoforge+1.21.1`
+- [Talking Heads](https://modrinth.com/project/talkingheads) `1.1.4+1.21.1+neoforge`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
 - [Terralith](https://modrinth.com/project/terralith) `2.6.2`
+- Thaumaturge `thaumaturge-1.21.1-NeoForge-1.1.1.jar` (curseforge)
+- [The Beyond](https://modrinth.com/project/the-beyond) `1.0.2`
 - [Thief](https://modrinth.com/project/thief) `1.2.7`
 - Toggle Better Combat `togglebettercombat-neoforge-1.0.0+1.21.1.jar` (curseforge)
 - [Toil and Trouble](https://modrinth.com/project/toil-and-trouble) `1.6.3+1.21.1-neoforge`
@@ -197,14 +195,12 @@
 - [Tweaks Delight](https://modrinth.com/project/tweaks-delight) `26.06.18-1.21-neoforge`
 - [Vanilla Backport](https://modrinth.com/project/vanillabackport) `1.2.2`
 - [Vanilla Backport Compat](https://modrinth.com/project/vb-compat) `2.4`
-- [Vanity: Aesthetic Armory](https://modrinth.com/project/vanity-aesthetic-armory) `1.1.1`
-- [Vanity: Colossal Weapons](https://modrinth.com/project/vanity-colossal-weapons) `1.0.2`
-- [Vanity: Statue Decoration](https://modrinth.com/project/vanity-statue-decoration) `1.0`
 - [Via Romana: Infrastructure-Driven Fast Travel](https://modrinth.com/project/via-romana) `2.2.3+1.21.1-neoforge`
+- [Villager API](https://modrinth.com/project/villagerapi) `1.26.11.3`
+- [Voice Chat Recording](https://modrinth.com/project/voice-chat-recording) `2.1`
 - [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.1`
-- [wd's Selling Bin](https://modrinth.com/project/wds-selling-bin) `1.6-NEOFORGE-1.21.1`
+- [wd's Selling Bin](https://modrinth.com/project/wds-selling-bin) `2.0-NEOFORGE-1.21.1`
 - [Wisp's Colourful Wildflowers](https://modrinth.com/project/wisps-colourful-wildflowers) `1.0.0`
-- [Wizards (RPG Series)](https://modrinth.com/project/wizards) `3.1.3+1.21.1-neoforge`
 - [YetAnotherConfigLib (YACL)](https://modrinth.com/project/yacl) `3.8.2+1.21.1-neoforge`
 
 _Generated by packweave._

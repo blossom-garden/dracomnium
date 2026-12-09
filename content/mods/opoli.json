@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "i2NQbLvK",
       "slug": "opoli",
-      "versionId": "EogJPdki",
-      "versionNumber": "1.139.0",
-      "filename": "apoli-1.139.0.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/i2NQbLvK/versions/EogJPdki/apoli-1.139.0.jar",
-      "sha1": "ca5dd3f0308626aa6635b579d40a46af8be7df63",
-      "sha512": "85343f21a9605ed478874dd523ffee5d75c5219bcb9869c4473a9ef396c9472dcdf19aefe4384573c26a079281ff04076629f5649b74bc508e1cafa3ab9a105e",
-      "fileSize": 4708641
+      "versionId": "iM05gMGY",
+      "versionNumber": "1.147.0",
+      "filename": "apoli-1.147.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/i2NQbLvK/versions/iM05gMGY/apoli-1.147.0.jar",
+      "sha1": "304651e53fc4b6e35cb8417939124d84b5f3c548",
+      "sha512": "0eeebd31ed69707df78618d36d0570810f3cd32814ef5750f30ff29391ae4f9b49b61d6224db181aa54dfe909277fe22835ab0467eeed8cc3a26f42a7d373d02",
+      "fileSize": 5245222
     }
   },
   "dependents": [

@@ -1,6 +1,6 @@
 # Dracomnium
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 186 mods (33 dependencies), 17 resource packs
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 184 mods (33 dependencies), 17 resource packs
 
 ## Contents
 
@@ -67,7 +67,6 @@
 - [Goulden's Vanilla Backpack](https://modrinth.com/project/gouldens-vanilla-backpack) `1.1`
 - [Hands-On Delight](https://modrinth.com/project/handson-delight) `1.9.0+1.21.1-neoforge`
 - [Hands-On Fishing](https://www.curseforge.com/projects/1845118) `Hands-On Fishing 1.1.1+1.21.1 (NeoForge)`
-- [Hands-On Penchant Reforged](https://www.curseforge.com/projects/1848680) `handsonpenchant-neoforge-1.21.1-1.0`
 - [Hands-on Thaumaturge](https://www.curseforge.com/projects/1832188) `handson_thaumaturge-neoforge-0.2.4+1.21.1.jar`
 - [Hands-On Vanilla](https://modrinth.com/project/handson-vanilla) `1.2.8+1.21.1-neoforge`
 - [Harvest Sweep](https://www.curseforge.com/projects/1844526) `Harvest Sweep 1.0.3 (NeoForge, 1.21.1)`
@@ -101,7 +100,6 @@
 - [Lootr](https://modrinth.com/project/lootr) `1.21.1-1.11.38.127`
 - [Mannequins](https://modrinth.com/project/mannequins) `3.0.0-rc.1`
 - [MCA 'n' Immersive Melodies Compat](https://modrinth.com/project/mca-n-immersive-melodies-compat) `1.0.0-beta2`
-- [MCA Capitals | A Monarchy Mod for MCA Reborn](https://modrinth.com/project/capitals-a-monarchy-mod-for-mca-reborn) `1.3.5`
 - [MCA Reborn](https://modrinth.com/project/minecraft-comes-alive-reborn) `7.8.0-beta.6+1.21.1`
 - [McQoy](https://modrinth.com/project/mcqoy) `0.4.1+neo-1.21`
 - [MemGuard](https://modrinth.com/project/memguard) `1.0.4`

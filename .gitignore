@@ -79,3 +79,5 @@ config/**/*.{toml,json,json5,jsonc,txt,properties,cfg,local,yaml,yml,md,seen,bin
 !config/simplecorpse-server.toml
 !config/terralith.json
 !config/via_romana.json
+overrides/patchouli_data.json
+overrides/config/burnt/mappings/

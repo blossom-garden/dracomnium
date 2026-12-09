@@ -32,3 +32,4 @@ earlyWindowSquir = false
 #dependencyOverrides.targetMod = ["-dep1", "+dep2"]
 [dependencyOverrides]
 	simple_smithing_overhaul = ["-jei"]
+	handsonpenchant = ["-penchant"]

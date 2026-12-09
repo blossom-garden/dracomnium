@@ -77,10 +77,6 @@
       "sha1": "9f5883d6c40c5f90369199d02ce2323c37ee7422"
     },
     {
-      "path": "content/mods/capitals-a-monarchy-mod-for-mca-reborn.json",
-      "sha1": "cb6e914ad1d8f666277649b9b856fa8549fa8460"
-    },
-    {
       "path": "content/mods/chunksmith.json",
       "sha1": "c08aaaa8b27bd1b03a89096a6616c7931cff0c2d"
     },
@@ -142,7 +138,7 @@
     },
     {
       "path": "content/mods/diegesis-api.json",
-      "sha1": "b0949e4302d1bf96c46eb26cf0c07182207a8e3a"
+      "sha1": "d0a7910ba8029f658b729c56b3bc07a64e125517"
     },
     {
       "path": "content/mods/distant-horizons-seedgen.json",
@@ -271,10 +267,6 @@
     {
       "path": "content/mods/hands-on-fishing.json",
       "sha1": "90cb17597a84fa44a77b7e61f072c3ebba17f941"
-    },
-    {
-      "path": "content/mods/hands-on-penchant-reforged.json",
-      "sha1": "2b4c6709e6f3c9c6679d891aa0034832815376dd"
     },
     {
       "path": "content/mods/hands-on-thaumaturge.json",
@@ -442,7 +434,7 @@
     },
     {
       "path": "content/mods/minecraft-comes-alive-reborn.json",
-      "sha1": "27da3b37b61bfff978748a32dc2f97b4eb84062e"
+      "sha1": "1dfaebbdd7c62febebfcfe84fdbdf622aa0c0ac9"
     },
     {
       "path": "content/mods/modernfix.json",
@@ -946,7 +938,7 @@
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
-      "sha1": "37ea13eaba90b138fe18cad1ed450ddfab3c23f7"
+      "sha1": "b64322be92a3813cc5cf845aa04c4f071b159fd8"
     },
     {
       "path": "overrides/config/bookofdragons-common.toml",
@@ -954,7 +946,7 @@
     },
     {
       "path": "overrides/config/fml.toml",
-      "sha1": "349388d5028307f0f41838a7b7ba04bcf564a950"
+      "sha1": "6f63dc54197208406ca116cf11b927c0ed6c2d05"
     },
     {
       "path": "overrides/config/modernfix-mixins.properties",
